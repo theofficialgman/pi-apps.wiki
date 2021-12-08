@@ -235,7 +235,7 @@ ARM32 ONLY
 ### ![This is an image](https://github.com/Botspot/pi-apps/blob/master/apps/GIMP/icon-24.png) ***[GIMP](https://github.com/Botspot/pi-apps/tree/master/apps/GIMP)***
 https://www.gimp.org/ - Made by The GIMP Team
 Added to Pi Apps by Lightstrike on Discord<br />
-ARM32/ARM64
+Package app
 
     Create images and edit photographs
     
@@ -262,7 +262,7 @@ ARM32/ARM64
 
 ### ![This is an image](https://github.com/Botspot/pi-apps/blob/master/apps/Kolourpaint/icon-24.png) ***[Kolourpaint](https://github.com/Botspot/pi-apps/tree/master/apps/Kolourpaint)***
 https://apps.kde.org/kolourpaint/ - Botspot<br />
-ARM32/ARM64
+Package app
 
     An easy-to-use paint program.
     KolourPaint is a simple painting program to quickly create raster images. It is useful as a touch-up tool and simple image editing tasks.
@@ -287,7 +287,7 @@ ARM32 ONLY
 
 ### ![This is an image](https://github.com/Botspot/pi-apps/blob/master/apps/LibreOffice/icon-24.png) ***[LibreOffice](https://github.com/Botspot/pi-apps/tree/master/apps/LibreOffice)***
 https://www.libreoffice.org - Botspot<br />
-ARM32/ARM64
+Package app
 
     Free office suite including a word editor, slideshow, spreadsheet, database, and image editor
     To run: Menu -> Office -> LibreOffice
@@ -343,7 +343,7 @@ ARM32/ARM64
     To run in a terminal: OpenSCAD.AppImage
 
 ### ![This is an image](https://github.com/Botspot/pi-apps/blob/master/apps/Processing%20IDE/icon-24.png) ***[Processing IDE](https://github.com/Botspot/pi-apps/tree/master/apps/Processing%20IDE)***
-processing.org - added by pi-dev500<br />
+https://processing.org/ - added by pi-dev500<br />
 ARM32/ARM64
 
     Simple Java IDE
@@ -397,7 +397,7 @@ ARM32 ONLY
 
 ### ![This is an image](https://github.com/Botspot/pi-apps/blob/master/apps/Scratch%203/icon-24.png) ***[Scratch 3](https://github.com/Botspot/pi-apps/tree/master/apps/Scratch%203)***
 https://scratch.mit.edu - Botspot<br />
-ARM32/ARM64
+Package app
 
     Enjoy learning computer programming with drag-n-drop blocks!
     This is Raspberry Pi's official electron build of Scratch 3 and it runs offline.
@@ -407,7 +407,7 @@ ARM32/ARM64
 
 ### ![This is an image](https://github.com/Botspot/pi-apps/blob/master/apps/Shotwell/icon-24.png) ***[Shotwell](https://github.com/Botspot/pi-apps/tree/master/apps/Shotwell)***
 https://shotwell-project.org/doc/html/ - Botspot<br />
-ARM32/ARM64
+Package app
 
     Organize, edit, and publish your photos.
     To run: Menu -> Graphics -> Shotwell
@@ -437,7 +437,7 @@ ARM32/ARM64
     This runs Sublime Text v2 with the Box86 emulator.
 
 ### ![This is an image](https://github.com/Botspot/pi-apps/blob/master/apps/Turbowarp/icon-24.png) ***[Turbowarp](https://github.com/Botspot/pi-apps/tree/master/apps/Turbowarp)***
-turbowarp.org - App added to pi-apps by Raspberry Pi News (bit.ly/rpnsite)
+https://turbowarp.org/ - App added to pi-apps by Raspberry Pi News (bit.ly/rpnsite)
 
 Made by the TurboWarp dev team (https://github.com/TurboWarp/)<br />
 ARM32/ARM64
@@ -791,7 +791,7 @@ ARM32/ARM64
 
 ### ![This is an image](https://github.com/Botspot/pi-apps/blob/master/apps/Filezilla/icon-24.png) ***[Filezilla](https://github.com/Botspot/pi-apps/tree/master/apps/Filezilla)***
 https://filezilla-project.org/ - Botspot<br />
-ARM32/ARM64
+Package app
 
     Download and upload files via FTP, FTPS, and HTTP
     This all allows you to connect to file-sharing servers on your home network or on the world wide web.
@@ -1099,7 +1099,7 @@ ARM32/ARM64
 
 ### ![This is an image](https://github.com/Botspot/pi-apps/blob/master/apps/MuseScore/icon-24.png) ***[MuseScore](https://github.com/Botspot/pi-apps/tree/master/apps/MuseScore)***
 https://musescore.org - Botspot<br />
-ARM32/ARM64
+Package app
 
     Professional music notation software
     To run: Menu -> Sound & Video -> MuseScore 2
@@ -1327,7 +1327,7 @@ ARM32/ARM64
     To run in a terminal: flameshot
 
 ### ![This is an image](https://github.com/Botspot/pi-apps/blob/master/apps/Geekbench/icon-24.png) ***[Geekbench](https://github.com/Botspot/pi-apps/tree/master/apps/Geekbench)***
-geekbench.com<br />
+https://www.geekbench.com/<br />
 ARM32/ARM64
 
     Geekbench 5 is a cross-platform benchmark that measures your system's performance with the press of a button. 
@@ -1358,7 +1358,7 @@ ARM32 ONLY
 
 ### ![This is an image](https://github.com/Botspot/pi-apps/blob/master/apps/Imager/icon-24.png) ***[Imager](https://github.com/Botspot/pi-apps/tree/master/apps/Imager)***
 https://www.raspberrypi.org/blog/raspberry-pi-imager-imaging-utility - Botspot<br />
-ARM32/ARM64
+Package app
 
     Raspberry Pi's official SD card imaging utility.
     This includes many features and customizations you can make to the image before flashing, and is overall very reliable.
@@ -1374,7 +1374,7 @@ ARM32/ARM64
 
 ### ![This is an image](https://github.com/Botspot/pi-apps/blob/master/apps/Nautilus/icon-24.png) ***[Nautilus](https://github.com/Botspot/pi-apps/tree/master/apps/Nautilus)***
 https://wiki.gnome.org/Apps/Files - Botspot<br />
-ARM32/ARM64
+Package app
 
     Feature-rich file manager for the GNOME desktop
     To run: Menu -> Accessories -> Nautilus
@@ -1498,7 +1498,7 @@ ARM32/ARM64
 
 ### ![This is an image](https://github.com/Botspot/pi-apps/blob/master/apps/Screenshot/icon-24.png) ***[Screenshot](https://github.com/Botspot/pi-apps/tree/master/apps/Screenshot)***
 https://apps.gnome.org/app/org.gnome.Screenshot - Botspot<br />
-ARM32/ARM64
+Package app
 
     Simple interface for capturing screenshots, similar to the Windows Snipping Tool.
     To run: Menu -> Accessories -> Screenshot
@@ -1522,7 +1522,7 @@ ARM32/ARM64
 
 ### ![This is an image](https://github.com/Botspot/pi-apps/blob/master/apps/Synaptic/icon-24.png) ***[Synaptic](https://github.com/Botspot/pi-apps/tree/master/apps/Synaptic)***
 https://www.lifewire.com/guide-to-synaptic-package-manager-220570y - Botspot<br />
-ARM32/ARM64
+Package app
 
     Advanced APT-package-management tool
     To run: Menu -> Preferences -> Synaptic Package Manager
