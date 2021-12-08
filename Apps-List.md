@@ -182,7 +182,7 @@
     To run: Menu -> Graphics -> FreeCAD
     To run in a terminal: FreeCAD
 
-### ***[GIMP](https://github.com/Botspot/pi-apps/tree/master/apps/GIMP)*** ![This is an image](https://github.com/Botspot/pi-apps/blob/master/apps/GIMP/icon-24.png) NONE
+### ***[GIMP](https://github.com/Botspot/pi-apps/tree/master/apps/GIMP)*** ![This is an image](https://github.com/Botspot/pi-apps/blob/master/apps/GIMP/icon-24.png) ARM32/ARM64
 
     Create images and edit photographs
     
@@ -202,7 +202,7 @@
     An IDE with visualizations for improving software comprehensibility.
     This IDE is used by many learning institutions and colleges for their classes.
 
-### ***[Kolourpaint](https://github.com/Botspot/pi-apps/tree/master/apps/Kolourpaint)*** ![This is an image](https://github.com/Botspot/pi-apps/blob/master/apps/Kolourpaint/icon-24.png) NONE
+### ***[Kolourpaint](https://github.com/Botspot/pi-apps/tree/master/apps/Kolourpaint)*** ![This is an image](https://github.com/Botspot/pi-apps/blob/master/apps/Kolourpaint/icon-24.png) ARM32/ARM64
 
     An easy-to-use paint program.
     KolourPaint is a simple painting program to quickly create raster images. It is useful as a touch-up tool and simple image editing tasks.
@@ -223,7 +223,7 @@
     
     This program runs extremely well on RPi. The only problem I (Botspot) could find was the sound effects don't work.
 
-### ***[LibreOffice](https://github.com/Botspot/pi-apps/tree/master/apps/LibreOffice)*** ![This is an image](https://github.com/Botspot/pi-apps/blob/master/apps/LibreOffice/icon-24.png) NONE
+### ***[LibreOffice](https://github.com/Botspot/pi-apps/tree/master/apps/LibreOffice)*** ![This is an image](https://github.com/Botspot/pi-apps/blob/master/apps/LibreOffice/icon-24.png) ARM32/ARM64
 
     Free office suite including a word editor, slideshow, spreadsheet, database, and image editor
     To run: Menu -> Office -> LibreOffice
@@ -310,7 +310,7 @@
     To run: Menu -> Programming -> Scratch 2.
     To run in a terminal: scratch2
 
-### ***[Scratch 3](https://github.com/Botspot/pi-apps/tree/master/apps/Scratch%203)*** ![This is an image](https://github.com/Botspot/pi-apps/blob/master/apps/Scratch%203/icon-24.png) NONE
+### ***[Scratch 3](https://github.com/Botspot/pi-apps/tree/master/apps/Scratch%203)*** ![This is an image](https://github.com/Botspot/pi-apps/blob/master/apps/Scratch%203/icon-24.png) ARM32/ARM64
 
     Enjoy learning computer programming with drag-n-drop blocks!
     This is Raspberry Pi's official electron build of Scratch 3 and it runs offline.
@@ -318,7 +318,7 @@
     To run in a terminal: /usr/lib/scratch3/scratch-desktop
     Note: Consider trying Turbowarp or Scratch 2 - both run faster than this version.
 
-### ***[Shotwell](https://github.com/Botspot/pi-apps/tree/master/apps/Shotwell)*** ![This is an image](https://github.com/Botspot/pi-apps/blob/master/apps/Shotwell/icon-24.png) NONE
+### ***[Shotwell](https://github.com/Botspot/pi-apps/tree/master/apps/Shotwell)*** ![This is an image](https://github.com/Botspot/pi-apps/blob/master/apps/Shotwell/icon-24.png) ARM32/ARM64
 
     Organize, edit, and publish your photos.
     To run: Menu -> Graphics -> Shotwell
@@ -604,7 +604,7 @@
     If you want to change the settings later, just click the Install button again.
     Originally adapted from: https://learn.adafruit.com/raspberry-pi-e-mail-notifier-using-leds/python-script
 
-### ***[Filezilla](https://github.com/Botspot/pi-apps/tree/master/apps/Filezilla)*** ![This is an image](https://github.com/Botspot/pi-apps/blob/master/apps/Filezilla/icon-24.png) NONE
+### ***[Filezilla](https://github.com/Botspot/pi-apps/tree/master/apps/Filezilla)*** ![This is an image](https://github.com/Botspot/pi-apps/blob/master/apps/Filezilla/icon-24.png) ARM32/ARM64
 
     Download and upload files via FTP, FTPS, and HTTP
     This all allows you to connect to file-sharing servers on your home network or on the world wide web.
@@ -848,7 +848,7 @@
     FreeTube has an interface similar to YouTube, but is slower and more innefficient than YouTubuddy. Try both and see which one you prefer!
     Disabling the compositor improves playback performance.
 
-### ***[MuseScore](https://github.com/Botspot/pi-apps/tree/master/apps/MuseScore)*** ![This is an image](https://github.com/Botspot/pi-apps/blob/master/apps/MuseScore/icon-24.png) NONE
+### ***[MuseScore](https://github.com/Botspot/pi-apps/tree/master/apps/MuseScore)*** ![This is an image](https://github.com/Botspot/pi-apps/blob/master/apps/MuseScore/icon-24.png) ARM32/ARM64
 
     Professional music notation software
     To run: Menu -> Sound & Video -> MuseScore 2
@@ -1043,7 +1043,7 @@
     
     To launch: Menu -> Applications -> 
 
-### ***[Imager](https://github.com/Botspot/pi-apps/tree/master/apps/Imager)*** ![This is an image](https://github.com/Botspot/pi-apps/blob/master/apps/Imager/icon-24.png) NONE
+### ***[Imager](https://github.com/Botspot/pi-apps/tree/master/apps/Imager)*** ![This is an image](https://github.com/Botspot/pi-apps/blob/master/apps/Imager/icon-24.png) ARM32/ARM64
 
     Raspberry Pi's official SD card imaging utility.
     This includes many features and customizations you can make to the image before flashing, and is overall very reliable.
@@ -1055,7 +1055,7 @@
     Software used to control autonomous vehicles.
     Mission Planner is a free, open-source ground station for communicating with autonomous aircraft, vehicles, or boats running Ardupilot firmware. It's used to monitor such vehicles, view logs, and create waypoint missions.
 
-### ***[Nautilus](https://github.com/Botspot/pi-apps/tree/master/apps/Nautilus)*** ![This is an image](https://github.com/Botspot/pi-apps/blob/master/apps/Nautilus/icon-24.png) NONE
+### ***[Nautilus](https://github.com/Botspot/pi-apps/tree/master/apps/Nautilus)*** ![This is an image](https://github.com/Botspot/pi-apps/blob/master/apps/Nautilus/icon-24.png) ARM32/ARM64
 
     Feature-rich file manager for the GNOME desktop
     To run: Menu -> Accessories -> Nautilus
@@ -1155,7 +1155,7 @@
 
     Screen mirror over USB or wireless ADB
 
-### ***[Screenshot](https://github.com/Botspot/pi-apps/tree/master/apps/Screenshot)*** ![This is an image](https://github.com/Botspot/pi-apps/blob/master/apps/Screenshot/icon-24.png) NONE
+### ***[Screenshot](https://github.com/Botspot/pi-apps/tree/master/apps/Screenshot)*** ![This is an image](https://github.com/Botspot/pi-apps/blob/master/apps/Screenshot/icon-24.png) ARM32/ARM64
 
     Simple interface for capturing screenshots, similar to the Windows Snipping Tool.
     To run: Menu -> Accessories -> Screenshot
@@ -1173,7 +1173,7 @@
     Snaps are app packages for desktop, cloud and IoT that are easy to install, secure, cross‐platform and dependency‐free.
     Snaps are discoverable and installable from the Snap Store, the app store for Linux with an audience of millions.
 
-### ***[Synaptic](https://github.com/Botspot/pi-apps/tree/master/apps/Synaptic)*** ![This is an image](https://github.com/Botspot/pi-apps/blob/master/apps/Synaptic/icon-24.png) NONE
+### ***[Synaptic](https://github.com/Botspot/pi-apps/tree/master/apps/Synaptic)*** ![This is an image](https://github.com/Botspot/pi-apps/blob/master/apps/Synaptic/icon-24.png) ARM32/ARM64
 
     Advanced APT-package-management tool
     To run: Menu -> Preferences -> Synaptic Package Manager
