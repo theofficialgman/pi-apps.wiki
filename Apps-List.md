@@ -17,7 +17,9 @@ ARM32/ARM64
     To run in a terminal: conky
 
 ### ![This is an image](https://github.com/Botspot/pi-apps/blob/master/apps/Conky%20Rings/icon-24.png) ***[Conky Rings](https://github.com/Botspot/pi-apps/tree/master/apps/Conky%20Rings)***
-[https://github.com/Botspot/rpi_conky/tree/master/conky_rings](https://github.com/Botspot/rpi_conky/tree/master/conky_rings)<br />
+[https://github.com/Botspot/rpi_conky/tree/master/conky_rings](https://github.com/Botspot/rpi_conky/tree/master/conky_rings) - phoenixbyrd for the files
+ryanfortner for the scripts
+Botspot for coloring the theme<br />
 ARM32/ARM64
 
     Animated gauges and graphs of your system, on your desktop.
@@ -50,7 +52,7 @@ ARM32/ARM64
     Novaspirit Tech made an excellent walkthrough video a while ago: https://www.youtube.com/watch?v=DJOAmYlDQuM
 
 ### ![This is an image](https://github.com/Botspot/pi-apps/blob/master/apps/Geany%20Dark%20Mode/icon-24.png) ***[Geany Dark Mode](https://github.com/Botspot/pi-apps/tree/master/apps/Geany%20Dark%20Mode)***
-[https://github.com/codebrainz/geany-themes](https://github.com/codebrainz/geany-themes)<br />
+[https://github.com/codebrainz/geany-themes](https://github.com/codebrainz/geany-themes) - Botspot. Oh yeah.<br />
 ARM32/ARM64
 
     Proper appearance theme for the Geany text editor.
@@ -58,7 +60,7 @@ ARM32/ARM64
     By default, this will apply the "spyder-dark" theme, (Botspot's favorite!), but it will also install many other themes to try out as well. To switch themes in Geany: View -> Change Color Scheme.
 
 ### ![This is an image](https://github.com/Botspot/pi-apps/blob/master/apps/Libreoffice%20MS%20theme/icon-24.png) ***[Libreoffice MS theme](https://github.com/Botspot/pi-apps/tree/master/apps/Libreoffice%20MS%20theme)***
-[https://github.com/Botspot/libreoffice-ms-theme](https://github.com/Botspot/libreoffice-ms-theme)<br />
+[https://github.com/Botspot/libreoffice-ms-theme](https://github.com/Botspot/libreoffice-ms-theme) - Botspot made this script and theme.<br />
 ARM32/ARM64
 
     Make Libreoffice to look like Microsoft office - icon theme and tabbed interface.
@@ -67,7 +69,8 @@ ARM32/ARM64
     Currently, the tabbed interface works for Calc, Impress, and Writer. Base and Math don't support it, and it doesn't display correctly on Draw for some reason.
 
 ### ![This is an image](https://github.com/Botspot/pi-apps/blob/master/apps/Lightpad/icon-24.png) ***[Lightpad](https://github.com/Botspot/pi-apps/tree/master/apps/Lightpad)***
-[https://github.com/libredeb/lightpad](https://github.com/libredeb/lightpad)<br />
+[https://github.com/libredeb/lightpad](https://github.com/libredeb/lightpad) - Installation Script Made By RPICoder
+App Added To Pi-Apps by RPICoder<br />
 ARM32/ARM64
 
     LightPad is a lightweight, simple and powerful application launcher.
@@ -75,7 +78,7 @@ ARM32/ARM64
     To run in a terminal: com.github.libredeb.lightpad
 
 ### ![This is an image](https://github.com/Botspot/pi-apps/blob/master/apps/Mac%20OS%20Theme/icon-24.png) ***[Mac OS Theme](https://github.com/Botspot/pi-apps/tree/master/apps/Mac%20OS%20Theme)***
-[https://github.com/techcoder20/MacOSBigSurThemeConverter](https://github.com/techcoder20/MacOSBigSurThemeConverter)<br />
+[https://github.com/techcoder20/MacOSBigSurThemeConverter](https://github.com/techcoder20/MacOSBigSurThemeConverter) - App Made By And Added To Pi-Apps By RPI Coder<br />
 ARM32 ONLY
 
     Realistic Light/Dark Mac OS Big Sur appearance theme. Uses XFCE desktop.
@@ -98,7 +101,8 @@ ARM32/ARM64
     To run in a terminal: oomox-gui
 
 ### ![This is an image](https://github.com/Botspot/pi-apps/blob/master/apps/Powerline-Shell/icon-24.png) ***[Powerline-Shell](https://github.com/Botspot/pi-apps/tree/master/apps/Powerline-Shell)***
-[https://github.com/techcoder20/RPI-PowerlineShell-Installer.git](https://github.com/techcoder20/RPI-PowerlineShell-Installer.git)<br />
+[https://github.com/techcoder20/RPI-PowerlineShell-Installer.git](https://github.com/techcoder20/RPI-PowerlineShell-Installer.git) - Installation Script Created By RPICoder
+Added To Pi Apps By Botspot<br />
 ARM32/ARM64
 
     A beautiful and useful prompt generator for Bash, ZSH, Fish, and tcsh:
@@ -110,7 +114,8 @@ ARM32/ARM64
     -It's easy to customize and extend.
 
 ### ![This is an image](https://github.com/Botspot/pi-apps/blob/master/apps/Ulauncher/icon-24.png) ***[Ulauncher](https://github.com/Botspot/pi-apps/tree/master/apps/Ulauncher)***
-[https://ulauncher.io/](https://ulauncher.io/)<br />
+[https://ulauncher.io/](https://ulauncher.io/) - RPiCoder on Discord recommended this.
+Botspot made the scripts.<br />
 ARM32/ARM64
 
     All-in-one application launcher, Google search engine, calculator, file manager...
@@ -124,7 +129,7 @@ ARM32/ARM64
     Installs an icon theme, GTK theme, openbox theme, mouse cursor theme, window shadows, window fading, desktop background and custom panel.
 
 ### ![This is an image](https://github.com/Botspot/pi-apps/blob/master/apps/Windows%20Screensavers/icon-24.png) ***[Windows Screensavers](https://github.com/Botspot/pi-apps/tree/master/apps/Windows%20Screensavers)***
-[https://github.com/Botspot/Screensavers](https://github.com/Botspot/Screensavers)<br />
+[https://github.com/Botspot/Screensavers](https://github.com/Botspot/Screensavers) - Botspot<br />
 ARM32 ONLY
 
     14 Windows screensavers that run well on Raspberry Pi.
@@ -140,7 +145,7 @@ ARM32 ONLY
     In addition to the Windows Screensavers, Botspot's Screensaver GUI also allows convenient installation of GPU-accelerated Xscreensaver, preset to enable the best ones out of 230 screensavers.
 
 ### ![This is an image](https://github.com/Botspot/pi-apps/blob/master/apps/XSnow/icon-24.png) ***[XSnow](https://github.com/Botspot/pi-apps/tree/master/apps/XSnow)***
-[https://www.ratrabbit.nl/ratrabbit/xsnow/](https://www.ratrabbit.nl/ratrabbit/xsnow/)<br />
+[https://www.ratrabbit.nl/ratrabbit/xsnow/](https://www.ratrabbit.nl/ratrabbit/xsnow/) - Thanks to Willem Vermin for developing this project.<br />
 ARM32/ARM64
 
     This turns your desktop wallpaper into an animated winter wonderland!
@@ -161,7 +166,7 @@ ARM32/ARM64
     To run in a terminal: /home/pi/arduino-1.8.13/arduino
 
 ### ![This is an image](https://github.com/Botspot/pi-apps/blob/master/apps/BlockPi/icon-24.png) ***[BlockPi](https://github.com/Botspot/pi-apps/tree/master/apps/BlockPi)***
-[https://github.com/alienzhangyw/BlockPi](https://github.com/alienzhangyw/BlockPi)<br />
+[https://github.com/alienzhangyw/BlockPi](https://github.com/alienzhangyw/BlockPi) - Botspot made the app's install scripts<br />
 ARM32/ARM64
 
     Create python programs using drag-n-drop blocks
@@ -171,7 +176,7 @@ ARM32/ARM64
     To run in a terminal: /opt/BlockPi/blockpi
 
 ### ![This is an image](https://github.com/Botspot/pi-apps/blob/master/apps/Boxy%20SVG/icon-24.png) ***[Boxy SVG](https://github.com/Botspot/pi-apps/tree/master/apps/Boxy%20SVG)***
-[https://github.com/Botspot/Boxy-SVG-RPi](https://github.com/Botspot/Boxy-SVG-RPi)<br />
+[https://github.com/Botspot/Boxy-SVG-RPi](https://github.com/Botspot/Boxy-SVG-RPi) - Shout-out to ItzCutePikachu for figuring out how to remove the annoying "Boxy SVG will stop working" pop-up from the javascript.<br />
 ARM32/ARM64
 
     The best vector graphics image editor for Raspberry Pi.
@@ -197,7 +202,7 @@ ARM32/ARM64
     To run in a terminal: ~/Cura.AppImage
 
 ### ![This is an image](https://github.com/Botspot/pi-apps/blob/master/apps/Drawing/icon-24.png) ***[Drawing](https://github.com/Botspot/pi-apps/tree/master/apps/Drawing)***
-[https://github.com/maoschanz/drawing](https://github.com/maoschanz/drawing)<br />
+[https://github.com/maoschanz/drawing](https://github.com/maoschanz/drawing) - Botspot<br />
 ARM32/ARM64
 
     Simple program used to hand-draw png images.
@@ -209,7 +214,7 @@ ARM32/ARM64
     sudo apt install kolourpaint
 
 ### ![This is an image](https://github.com/Botspot/pi-apps/blob/master/apps/Eagle%20CAD/icon-24.png) ***[Eagle CAD](https://github.com/Botspot/pi-apps/tree/master/apps/Eagle%20CAD)***
-[http://eagle.autodesk.com/eagle/software-versions/1](http://eagle.autodesk.com/eagle/software-versions/1)<br />
+[http://eagle.autodesk.com/eagle/software-versions/1](http://eagle.autodesk.com/eagle/software-versions/1) - Botspot made this app.<br />
 ARM32 ONLY
 
     Design printed circuit boards.
@@ -219,7 +224,7 @@ ARM32 ONLY
     To run in a terminal: eagle
 
 ### ![This is an image](https://github.com/Botspot/pi-apps/blob/master/apps/FreeCAD/icon-24.png) ***[FreeCAD](https://github.com/Botspot/pi-apps/tree/master/apps/FreeCAD)***
-[https://scruss.com/blog/2020/02/16/freecad-on-raspberry-pi-4/](https://scruss.com/blog/2020/02/16/freecad-on-raspberry-pi-4/)<br />
+[https://scruss.com/blog/2020/02/16/freecad-on-raspberry-pi-4/](https://scruss.com/blog/2020/02/16/freecad-on-raspberry-pi-4/) - .deb compiled by @ryanfortner (GitHub)<br />
 ARM32 ONLY
 
     3D designer software. Unlike the repository's version of FreeCAD, this one actually works.
@@ -228,7 +233,8 @@ ARM32 ONLY
     To run in a terminal: FreeCAD
 
 ### ![This is an image](https://github.com/Botspot/pi-apps/blob/master/apps/GIMP/icon-24.png) ***[GIMP](https://github.com/Botspot/pi-apps/tree/master/apps/GIMP)***
-[https://www.gimp.org/](https://www.gimp.org/)<br />
+[https://www.gimp.org/](https://www.gimp.org/) - Made by The GIMP Team
+Added to Pi Apps by Lightstrike on Discord<br />
 ARM32/ARM64
 
     Create images and edit photographs
@@ -240,21 +246,22 @@ ARM32/ARM64
     To run in terminal: gimp
 
 ### ![This is an image](https://github.com/Botspot/pi-apps/blob/master/apps/Intellij%20IDEA/icon-24.png) ***[Intellij IDEA](https://github.com/Botspot/pi-apps/tree/master/apps/Intellij%20IDEA)***
-[https://www.jetbrains.com/idea/](https://www.jetbrains.com/idea/)<br />
+[https://www.jetbrains.com/idea/](https://www.jetbrains.com/idea/) - Thanks to GlacierPark19 for suggesting this app be added.
+Botspot made it.<br />
 ARM32/ARM64
 
     IntelliJ IDEA is an IDE designed to maximize developer productivity.
     It does the routine and repetitive tasks for you by providing clever code completion, static code analysis, and refactorings, and lets you focus on the bright side of software development, making it not only productive but also an enjoyable experience.
 
 ### ![This is an image](https://github.com/Botspot/pi-apps/blob/master/apps/jGRASP%20IDE/icon-24.png) ***[jGRASP IDE](https://github.com/Botspot/pi-apps/tree/master/apps/jGRASP%20IDE)***
-[https://www.jgrasp.org/index.html](https://www.jgrasp.org/index.html)<br />
+[https://www.jgrasp.org/index.html](https://www.jgrasp.org/index.html) - Botspot made this app.<br />
 ARM32/ARM64
 
     An IDE with visualizations for improving software comprehensibility.
     This IDE is used by many learning institutions and colleges for their classes.
 
 ### ![This is an image](https://github.com/Botspot/pi-apps/blob/master/apps/Kolourpaint/icon-24.png) ***[Kolourpaint](https://github.com/Botspot/pi-apps/tree/master/apps/Kolourpaint)***
-[https://apps.kde.org/kolourpaint/](https://apps.kde.org/kolourpaint/)<br />
+[https://apps.kde.org/kolourpaint/](https://apps.kde.org/kolourpaint/) - Botspot<br />
 ARM32/ARM64
 
     An easy-to-use paint program.
@@ -269,7 +276,7 @@ ARM32/ARM64
     To run in terminal: kolourpaint
 
 ### ![This is an image](https://github.com/Botspot/pi-apps/blob/master/apps/Lego%20Digital%20Designer/icon-24.png) ***[Lego Digital Designer](https://github.com/Botspot/pi-apps/tree/master/apps/Lego%20Digital%20Designer)***
-[https://github.com/Botspot/lego-digital-designer-rpi](https://github.com/Botspot/lego-digital-designer-rpi)<br />
+[https://github.com/Botspot/lego-digital-designer-rpi](https://github.com/Botspot/lego-digital-designer-rpi) - Botspot<br />
 ARM32 ONLY
 
     Play with virtual Lego blocks and create your own plans!
@@ -279,7 +286,7 @@ ARM32 ONLY
     This program runs extremely well on RPi. The only problem I (Botspot) could find was the sound effects don't work.
 
 ### ![This is an image](https://github.com/Botspot/pi-apps/blob/master/apps/LibreOffice/icon-24.png) ***[LibreOffice](https://github.com/Botspot/pi-apps/tree/master/apps/LibreOffice)***
-[https://www.libreoffice.org](https://www.libreoffice.org)<br />
+[https://www.libreoffice.org](https://www.libreoffice.org) - Botspot<br />
 ARM32/ARM64
 
     Free office suite including a word editor, slideshow, spreadsheet, database, and image editor
@@ -293,7 +300,8 @@ ARM32 ONLY
     Develop printed circuit boards.
 
 ### ![This is an image](https://github.com/Botspot/pi-apps/blob/master/apps/LinuxCNC/icon-24.png) ***[LinuxCNC](https://github.com/Botspot/pi-apps/tree/master/apps/LinuxCNC)***
-[http://linuxcnc.org](http://linuxcnc.org)<br />
+[http://linuxcnc.org](http://linuxcnc.org) - Thanks to the LinuxCNC community for creating LinuxCNC
+Thanks to Crilum on GitHub for making the scripts.<br />
 ARM32 ONLY
 
     LinuxCNC controls CNC machines. It can drive milling machines, lathes, 3D printers, laser cutters, plasma cutters, robot arms, hexapods, and more.
@@ -304,7 +312,7 @@ ARM32 ONLY
     LinuxCNC is software that runs on Linux, on most standard PCs, that can interpret G-code and run a CNC machine. It was originally developed on a milling machine, but support was added for lathes and many other types of machine. It can be used with mills, lathes, plasma cutters, routers, robots, and so on.
 
 ### ![This is an image](https://github.com/Botspot/pi-apps/blob/master/apps/Notepad%20++/icon-24.png) ***[Notepad ++](https://github.com/Botspot/pi-apps/tree/master/apps/Notepad%20++)***
-[https://notepad-plus-plus.org/](https://notepad-plus-plus.org/)<br />
+[https://notepad-plus-plus.org/](https://notepad-plus-plus.org/) - App added to pi-apps by RPICoder<br />
 ARM32 ONLY
 
     Notepad++ is a free source code editor and Notepad replacement that supports several languages. 
@@ -336,7 +344,7 @@ ARM32/ARM64
     To run in a terminal: OpenSCAD.AppImage
 
 ### ![This is an image](https://github.com/Botspot/pi-apps/blob/master/apps/Processing%20IDE/icon-24.png) ***[Processing IDE](https://github.com/Botspot/pi-apps/tree/master/apps/Processing%20IDE)***
-[processing.org](processing.org)<br />
+[processing.org](processing.org) - added by pi-dev500<br />
 ARM32/ARM64
 
     Simple Java IDE
@@ -353,7 +361,7 @@ ARM32/ARM64
     Takes a 3D model and slices it for use in a 3D printer.
 
 ### ![This is an image](https://github.com/Botspot/pi-apps/blob/master/apps/Pycharm%20CE/icon-24.png) ***[Pycharm CE](https://github.com/Botspot/pi-apps/tree/master/apps/Pycharm%20CE)***
-[https://www.jetbrains.com/pycharm/](https://www.jetbrains.com/pycharm/)<br />
+[https://www.jetbrains.com/pycharm/](https://www.jetbrains.com/pycharm/) - Thanks to gam3t3chelectronicshobbyhouse a.k.a 'Gam3t3ch' for "Installing PyCharm on Raspberry Pi 4" from element14. Also, fabianmendes for introducing it into pi-apps.<br />
 ARM32/ARM64
 
     Python Community Edition IDE for Professional and Educational Developers.
@@ -364,7 +372,8 @@ ARM32/ARM64
     For Educational purposes, the "EDUtools" plugin can be installed. Go to the right corner from the Pycharm start up portal: Configurate > Plugins > Search for: EDUtools > Install it and restart the IDE. Then you will able to select "Learn and Teach" for courses.
 
 ### ![This is an image](https://github.com/Botspot/pi-apps/blob/master/apps/Remarkable/icon-24.png) ***[Remarkable](https://github.com/Botspot/pi-apps/tree/master/apps/Remarkable)***
-[https://remarkableapp.github.io](https://remarkableapp.github.io)<br />
+[https://remarkableapp.github.io](https://remarkableapp.github.io) - Added to Pi-Apps by Itai-Nelken.
+Thanks to seiferteric on GitHub for providing the DEB package fix.<br />
 ARM32/ARM64
 
     A fully featured Markdown editor for Linux.
@@ -379,7 +388,7 @@ ARM32/ARM64
     - Keyboard Shortcuts
 
 ### ![This is an image](https://github.com/Botspot/pi-apps/blob/master/apps/Scratch%202/icon-24.png) ***[Scratch 2](https://github.com/Botspot/pi-apps/tree/master/apps/Scratch%202)***
-[https://github.com/Botspot/scratch2](https://github.com/Botspot/scratch2)<br />
+[https://github.com/Botspot/scratch2](https://github.com/Botspot/scratch2) - Botspot<br />
 ARM32 ONLY
 
     Scratch 2 was removed from RPiOS in January. Install it back with this app!
@@ -388,7 +397,7 @@ ARM32 ONLY
     To run in a terminal: scratch2
 
 ### ![This is an image](https://github.com/Botspot/pi-apps/blob/master/apps/Scratch%203/icon-24.png) ***[Scratch 3](https://github.com/Botspot/pi-apps/tree/master/apps/Scratch%203)***
-[https://scratch.mit.edu](https://scratch.mit.edu)<br />
+[https://scratch.mit.edu](https://scratch.mit.edu) - Botspot<br />
 ARM32/ARM64
 
     Enjoy learning computer programming with drag-n-drop blocks!
@@ -398,7 +407,7 @@ ARM32/ARM64
     Note: Consider trying Turbowarp or Scratch 2 - both run faster than this version.
 
 ### ![This is an image](https://github.com/Botspot/pi-apps/blob/master/apps/Shotwell/icon-24.png) ***[Shotwell](https://github.com/Botspot/pi-apps/tree/master/apps/Shotwell)***
-[https://shotwell-project.org/doc/html/](https://shotwell-project.org/doc/html/)<br />
+[https://shotwell-project.org/doc/html/](https://shotwell-project.org/doc/html/) - Botspot<br />
 ARM32/ARM64
 
     Organize, edit, and publish your photos.
@@ -406,7 +415,9 @@ ARM32/ARM64
     To run in terminal: shotwell
 
 ### ![This is an image](https://github.com/Botspot/pi-apps/blob/master/apps/StackEdit/icon-24.png) ***[StackEdit](https://github.com/Botspot/pi-apps/tree/master/apps/StackEdit)***
-[https://stackedit.io/](https://stackedit.io/)<br />
+[https://stackedit.io/](https://stackedit.io/) - Added to pi-apps by Itai-Nelken.
+webapps compiled by Itai-Nelken using nativefier.
+nativefier by jiahaog.<br />
 ARM32/ARM64
 
     Full-featured, open-source Markdown editor.
@@ -416,7 +427,7 @@ ARM32/ARM64
     To run in a terminal: ~/stackedit/StackEdit
 
 ### ![This is an image](https://github.com/Botspot/pi-apps/blob/master/apps/Sublime%20Text/icon-24.png) ***[Sublime Text](https://github.com/Botspot/pi-apps/tree/master/apps/Sublime%20Text)***
-[https://www.sublimetext.com/](https://www.sublimetext.com/)<br />
+[https://www.sublimetext.com/](https://www.sublimetext.com/) - Added to pi-apps by Itai Nelken<br />
 ARM32/ARM64
 
     Cross-platform source code editor with a Python application programming interface.
@@ -427,7 +438,9 @@ ARM32/ARM64
     This runs Sublime Text v2 with the Box86 emulator.
 
 ### ![This is an image](https://github.com/Botspot/pi-apps/blob/master/apps/Turbowarp/icon-24.png) ***[Turbowarp](https://github.com/Botspot/pi-apps/tree/master/apps/Turbowarp)***
-[turbowarp.org](turbowarp.org)<br />
+[turbowarp.org](turbowarp.org) - App added to pi-apps by Raspberry Pi News (bit.ly/rpnsite)
+
+Made by the TurboWarp dev team (https://github.com/TurboWarp/)<br />
 ARM32/ARM64
 
     Scratch 3 Desktop, but runs much faster. Also known as 'TurboWarp'
@@ -436,7 +449,9 @@ ARM32/ARM64
     To run: Menu -> Programming -> TurboWarp
 
 ### ![This is an image](https://github.com/Botspot/pi-apps/blob/master/apps/Visual%20Studio%20Code/icon-24.png) ***[Visual Studio Code](https://github.com/Botspot/pi-apps/tree/master/apps/Visual%20Studio%20Code)***
-[https://code.visualstudio.com/](https://code.visualstudio.com/)<br />
+[https://code.visualstudio.com/](https://code.visualstudio.com/) - Install script written by RaspberryPiNews on YT
+Small change to description by CleanMachine1
+Original program made by Microsoft<br />
 ARM32/ARM64
 
     Visual Studio Code is a free source-code editor made by Microsoft.
@@ -446,14 +461,15 @@ ARM32/ARM64
     
 
 ### ![This is an image](https://github.com/Botspot/pi-apps/blob/master/apps/VSCodium/icon-24.png) ***[VSCodium](https://github.com/Botspot/pi-apps/tree/master/apps/VSCodium)***
-[https://vscodium.com/](https://vscodium.com/)<br />
+[https://vscodium.com/](https://vscodium.com/) - Added to pi-apps by @ryanfortner (Github)<br />
 ARM32/ARM64
 
     Visual Studio Code builds without the telemetry and tracking.
     Microsoft's vscode source code is open source (MIT-licensed), but the product available for download (Visual Studio Code) is licensed under this not-FLOSS license and contains telemetry/tracking.
 
 ### ![This is an image](https://github.com/Botspot/pi-apps/blob/master/apps/WPS%20Office/icon-24.png) ***[WPS Office](https://github.com/Botspot/pi-apps/tree/master/apps/WPS%20Office)***
-[https://www.wps.com](https://www.wps.com)<br />
+[https://www.wps.com](https://www.wps.com) - Botspot figured out how to instapp WPS Office on PiOS64.
+Botspot submitted this app to Pi-Apps.<br />
 ARM64 ONLY
 
     This is the Chinese version of Microsoft Office.
@@ -461,7 +477,9 @@ ARM64 ONLY
 # Games
 
 ### ![This is an image](https://github.com/Botspot/pi-apps/blob/master/apps/Amiberry/icon-24.png) ***[Amiberry](https://github.com/Botspot/pi-apps/tree/master/apps/Amiberry)***
-[https://github.com/midwan/amiberry/](https://github.com/midwan/amiberry/)<br />
+[https://github.com/midwan/amiberry/](https://github.com/midwan/amiberry/) - Program created by Dimitris Panokostas (midwan) on GitHub.
+Debian packages created by @ryanfortner (GitHub)
+Scripts created by @ryanfortner (GitHub)<br />
 ARM32/ARM64
 
     Amiberry is a well-optimized, high-performance emulator for running Amiga games on low-power ARM boards like Raspberry Pi.
@@ -469,19 +487,25 @@ ARM32/ARM64
     Run it via the main Menu > Games > Amiberry.
 
 ### ![This is an image](https://github.com/Botspot/pi-apps/blob/master/apps/AstroMenace/icon-24.png) ***[AstroMenace](https://github.com/Botspot/pi-apps/tree/master/apps/AstroMenace)***
-[https://github.com/viewizard/astromenace](https://github.com/viewizard/astromenace)<br />
+[https://github.com/viewizard/astromenace](https://github.com/viewizard/astromenace) - All contributer in github page
+added to pi-apps by Painadath
+samuelpainadath@gmail.com<br />
 ARM32/ARM64
 
     Immerse into a decisive battle against tons of cunning foes, face the terrifying bosses and protect your homeland throughout 15 diverse levels of the game. The hardcore gameplay of AstroMenace, packed with pure non-stop action, will become a full scale test for your basic instinct of survival.
 
 ### ![This is an image](https://github.com/Botspot/pi-apps/blob/master/apps/BlockBench/icon-24.png) ***[BlockBench](https://github.com/Botspot/pi-apps/tree/master/apps/BlockBench)***
-[https://github.com/JannisX11/blockbench](https://github.com/JannisX11/blockbench)<br />
+[https://github.com/JannisX11/blockbench](https://github.com/JannisX11/blockbench) - JannisX11 (GitHub) for creating the program
+ryanfortner (GitHub) for writing scripts, and hosting the debs
+cycool29 (GitHub) for compiling debs<br />
 ARM32/ARM64
 
     Blockbench is a free, modern model editor for low-poly and boxy models with pixel art textures. Models can be exported into standardized formats, to be shared, rendered, 3D-printed, or used in game engines. There are also multiple dedicated formats for Minecraft Java and Bedrock Edition with format-specific features.
 
 ### ![This is an image](https://github.com/Botspot/pi-apps/blob/master/apps/Chiaki/icon-24.png) ***[Chiaki](https://github.com/Botspot/pi-apps/tree/master/apps/Chiaki)***
-[https://github.com/Fredrum/chiaki/wiki/Chiaki-for-the-Raspberry-Pi](https://github.com/Fredrum/chiaki/wiki/Chiaki-for-the-Raspberry-Pi)<br />
+[https://github.com/Fredrum/chiaki/wiki/Chiaki-for-the-Raspberry-Pi](https://github.com/Fredrum/chiaki/wiki/Chiaki-for-the-Raspberry-Pi) - Chiaki software implementation by Florian Märkl: https://github.com/thestr4ng3r
+Raspberry Pi fork implementation by Blueroom VR: https://github.com/Fredrum
+Added to Pi-Apps by Markieautarkie: https://github.com/Markieautarkie<br />
 ARM32/ARM64
 
     Chiaki is a free and open source software client which enables PlayStation 4/5 remote play on the Raspberry Pi.
@@ -525,7 +549,13 @@ ARM32 ONLY
     To exit: select "Quit" in the game's main menu.
 
 ### ![This is an image](https://github.com/Botspot/pi-apps/blob/master/apps/Doom%203/icon-24.png) ***[Doom 3](https://github.com/Botspot/pi-apps/tree/master/apps/Doom%203)***
-[https://github.com/techcoder20/RPIDoom3Installer.git](https://github.com/techcoder20/RPIDoom3Installer.git)<br />
+[https://github.com/techcoder20/RPIDoom3Installer.git](https://github.com/techcoder20/RPIDoom3Installer.git) - Script Created By RPI Coder
+Added To Pi apps by Botspot
+
+Testers:
+Lukefrenner
+Botspot
+Nikolay Dubnov<br />
 ARM32 ONLY
 
     Doom 3 is a 2004 horror first-person shooter video game developed by id Software and published by Activision.
@@ -533,7 +563,9 @@ ARM32 ONLY
     As one of only a few survivors, you must fight your way to hell and back against a horde of evil monsters.
 
 ### ![This is an image](https://github.com/Botspot/pi-apps/blob/master/apps/Godot/icon-24.png) ***[Godot](https://github.com/Botspot/pi-apps/tree/master/apps/Godot)***
-[https://github.com/hiulit/Unofficial-Godot-Engine-Raspberry-Pi](https://github.com/hiulit/Unofficial-Godot-Engine-Raspberry-Pi)<br />
+[https://github.com/hiulit/Unofficial-Godot-Engine-Raspberry-Pi](https://github.com/hiulit/Unofficial-Godot-Engine-Raspberry-Pi) - Credits to Irtexo for putting it on Pi-Apps.
+Credits to Hiulit for porting it to the Rpi.
+Credits to Juan Linietsky and Ariel Manzur for creating Godot.<br />
 ARM32/ARM64
 
     Open Source Game Engine that's run fine on Rpi (for 2d games).
@@ -553,7 +585,9 @@ ARM32 ONLY
     To run in a terminal: ~/.fheroes2/fheroes2-rpi
 
 ### ![This is an image](https://github.com/Botspot/pi-apps/blob/master/apps/Minecraft%20Bedrock/icon-24.png) ***[Minecraft Bedrock](https://github.com/Botspot/pi-apps/tree/master/apps/Minecraft%20Bedrock)***
-[https://github.com/ChristopherHX/linux-packaging-scripts/releases/tag/appimage](https://github.com/ChristopherHX/linux-packaging-scripts/releases/tag/appimage)<br />
+[https://github.com/ChristopherHX/linux-packaging-scripts/releases/tag/appimage](https://github.com/ChristopherHX/linux-packaging-scripts/releases/tag/appimage) - Install script written by RaspberryPiNews on YT
+Appimage made by ChristopherHX on Github
+Program made by everyone at [minecraft-linux](https://github.com/minecraft-linux) on Github<br />
 ARM32/ARM64
 
     Unoffical launcher for Minecraft Bedrock edition
@@ -566,7 +600,11 @@ ARM32/ARM64
      ∙ And much more!
 
 ### ![This is an image](https://github.com/Botspot/pi-apps/blob/master/apps/Minecraft%20Java/icon-24.png) ***[Minecraft Java](https://github.com/Botspot/pi-apps/tree/master/apps/Minecraft%20Java)***
-[https://www.lunarclient.com/](https://www.lunarclient.com/)<br />
+[https://www.lunarclient.com/](https://www.lunarclient.com/) - Lunar Client is developed by MoonsworthLLC
+The ARM fork of Lunar Client is maintained by gl91306 on Github: https://github.com/gl91306/lunar
+ARM lwjgl libs uploaded by rpiMike on the Raspberry Pi Forums
+Install script written by RaspberryPiNews on Youtube/mobilegmYT on Github
+Scripts re-written by Botspot<br />
 ARM32/ARM64
 
     Minecraft Java - now supports Microsoft accounts and Optifine!
@@ -587,7 +625,7 @@ ARM32/ARM64
     - It's easy to install in a self contained AppImage.
 
 ### ![This is an image](https://github.com/Botspot/pi-apps/blob/master/apps/Minecraft%20Java%20MultiMC5/icon-24.png) ***[Minecraft Java MultiMC5](https://github.com/Botspot/pi-apps/tree/master/apps/Minecraft%20Java%20MultiMC5)***
-[https://github.com/cobalt2727/L4T-Megascript/blob/master/scripts/games_and_emulators/minecraft_java_multimc.sh](https://github.com/cobalt2727/L4T-Megascript/blob/master/scripts/games_and_emulators/minecraft_java_multimc.sh)<br />
+[https://github.com/cobalt2727/L4T-Megascript/blob/master/scripts/games_and_emulators/minecraft_java_multimc.sh](https://github.com/cobalt2727/L4T-Megascript/blob/master/scripts/games_and_emulators/minecraft_java_multimc.sh) - Install script written by theofficialgman based on the version for the L4T Megascript<br />
 ARM32/ARM64
 
     NOTE: For best performance, we recommend a version like 1.12.2 + Optifine or the latest Minecraft with Optifabric or Sodium/Lithium/Phosphor Fabric Mods.
@@ -612,7 +650,10 @@ ARM32/ARM64
     
     If you have found a bug and it is re-producible on official MultiMC5 builds, then it can be submitted at https://github.com/MultiMC/MultiMC5/issues. Otherwise, bugs should be submitted to https://github.com/Botspot/pi-apps/issues
 ### ![This is an image](https://github.com/Botspot/pi-apps/blob/master/apps/Minecraft%20Pi%20(Modded)/icon-24.png) ***[Minecraft Pi (Modded)](https://github.com/Botspot/pi-apps/tree/master/apps/Minecraft%20Pi%20(Modded))***
-[https://discord.com/invite/aDqejQGMMy](https://discord.com/invite/aDqejQGMMy)<br />
+[https://discord.com/invite/aDqejQGMMy](https://discord.com/invite/aDqejQGMMy) - Game mods and jMCPIL made by TheBrokenRail#5376 on Discord
+gMCPIL made by Alvarito050506#8207 on Discord
+
+Ported to Pi-Apps by TheBrokenRail#5376 on Discord with a little help from Botspot.<br />
 ARM32/ARM64
 
     A modded version of Minecraft: Pi Edition with things like survival mode, multiplayer support, and more!
@@ -633,7 +674,7 @@ ARM32/ARM64
     Mouse scroll doesn't exist, you need to use your mouse to drag stuff like the crafting menu.
 
 ### ![This is an image](https://github.com/Botspot/pi-apps/blob/master/apps/PPSSPP%20(PSP%20emulator)/icon-24.png) ***[PPSSPP (PSP emulator)](https://github.com/Botspot/pi-apps/tree/master/apps/PPSSPP%20(PSP%20emulator))***
-[http://ppsspp.org](http://ppsspp.org)<br />
+[http://ppsspp.org](http://ppsspp.org) - Added to pi-apps by @ryanfortner (Github)<br />
 ARM32/ARM64
 
     A PSP emulator that can run PSP games in full HD and can upscale textures also.
@@ -648,7 +689,8 @@ ARM32 ONLY
     To run: Menu -> Games -> Steam
 
 ### ![This is an image](https://github.com/Botspot/pi-apps/blob/master/apps/Stunt%20Rally/icon-24.png) ***[Stunt Rally](https://github.com/Botspot/pi-apps/tree/master/apps/Stunt%20Rally)***
-[http://stuntrally.tuxfamily.org/](http://stuntrally.tuxfamily.org/)<br />
+[http://stuntrally.tuxfamily.org/](http://stuntrally.tuxfamily.org/) - Compiled and packaged into a deb by Itai-Nelken.
+Added to pi-apps by Itai-Nelken.<br />
 ARM32/ARM64
 
     Racing game with rally style driving, mostly on gravel.
@@ -674,7 +716,10 @@ ARM32/ARM64
 # Internet
 
 ### ![This is an image](https://github.com/Botspot/pi-apps/blob/master/apps/Angry%20IP%20scanner/icon-24.png) ***[Angry IP scanner](https://github.com/Botspot/pi-apps/tree/master/apps/Angry%20IP%20scanner)***
-[https://angryip.org](https://angryip.org)<br />
+[https://angryip.org](https://angryip.org) - Added to pi-apps by Itai-Nelken.
+
+Big thanks to chunky-milk for finding that this app works on the rpi.
+https://github.com/chunky-milk/pi-bashscripts-files/tree/main/angry-ip-scanner<br />
 ARM32/ARM64
 
     Scans local networks as well as Internet
@@ -685,7 +730,7 @@ ARM32/ARM64
     Free and open-source.
 
 ### ![This is an image](https://github.com/Botspot/pi-apps/blob/master/apps/AnyDesk/icon-24.png) ***[AnyDesk](https://github.com/Botspot/pi-apps/tree/master/apps/AnyDesk)***
-[https://anydesk.com/en/downloads/raspberry-pi](https://anydesk.com/en/downloads/raspberry-pi)<br />
+[https://anydesk.com/en/downloads/raspberry-pi](https://anydesk.com/en/downloads/raspberry-pi) - @fabianmendes just brought it to the pi-apps.<br />
 ARM32 ONLY
 
     AnyDesk is the ultimate remote desktop solution for editing and maintaining a desktop or server from a remote location using Linux on Raspberry Pi.
@@ -706,7 +751,7 @@ ARM32/ARM64
     
 
 ### ![This is an image](https://github.com/Botspot/pi-apps/blob/master/apps/CloudBuddy/icon-24.png) ***[CloudBuddy](https://github.com/Botspot/pi-apps/tree/master/apps/CloudBuddy)***
-[https://github.com/Botspot/cloudbuddy](https://github.com/Botspot/cloudbuddy)<br />
+[https://github.com/Botspot/cloudbuddy](https://github.com/Botspot/cloudbuddy) - Botspot made, Botspot added.<br />
 ARM32/ARM64
 
     CloudBuddy is the ultimate wizard for cloud storage. Google Drive, Onedrive, Dropbox, and many more.
@@ -716,7 +761,9 @@ ARM32/ARM64
     To run in terminal: ~/cloudbuddy/main.sh
 
 ### ![This is an image](https://github.com/Botspot/pi-apps/blob/master/apps/Deskreen/icon-24.png) ***[Deskreen](https://github.com/Botspot/pi-apps/tree/master/apps/Deskreen)***
-[https://deskreen.com/](https://deskreen.com/)<br />
+[https://deskreen.com/](https://deskreen.com/) - Thanks to pavlobu and all contibuters for developing Deskreen.
+Thanks to Crilum on GitHub for making the scripts.
+Thanks to ryanfortner on GitHub for having and hosting the debs!<br />
 ARM32/ARM64
 
     Share your desktop to your browser, and turn any device into a second screen!
@@ -725,7 +772,7 @@ ARM32/ARM64
     or run from your Terminal: deskreen
 
 ### ![This is an image](https://github.com/Botspot/pi-apps/blob/master/apps/Discord/icon-24.png) ***[Discord](https://github.com/Botspot/pi-apps/tree/master/apps/Discord)***
-[https://github.com/SpacingBat3/WebCord/](https://github.com/SpacingBat3/WebCord/)<br />
+[https://github.com/SpacingBat3/WebCord/](https://github.com/SpacingBat3/WebCord/) - Discord app by SpacingBat3<br />
 ARM32/ARM64
 
     Fast Discord client for ARM that mimics the official Discord client.
@@ -744,7 +791,7 @@ ARM32/ARM64
     Originally adapted from: https://learn.adafruit.com/raspberry-pi-e-mail-notifier-using-leds/python-script
 
 ### ![This is an image](https://github.com/Botspot/pi-apps/blob/master/apps/Filezilla/icon-24.png) ***[Filezilla](https://github.com/Botspot/pi-apps/tree/master/apps/Filezilla)***
-[https://filezilla-project.org/](https://filezilla-project.org/)<br />
+[https://filezilla-project.org/](https://filezilla-project.org/) - Botspot<br />
 ARM32/ARM64
 
     Download and upload files via FTP, FTPS, and HTTP
@@ -754,7 +801,8 @@ ARM32/ARM64
     Note: For more cloud-storage, see the CloudBuddy app.
 
 ### ![This is an image](https://github.com/Botspot/pi-apps/blob/master/apps/Lokinet/icon-24.png) ***[Lokinet](https://github.com/Botspot/pi-apps/tree/master/apps/Lokinet)***
-[https://wiki.oxen.io/wiki/Main_Page](https://wiki.oxen.io/wiki/Main_Page)<br />
+[https://wiki.oxen.io/wiki/Main_Page](https://wiki.oxen.io/wiki/Main_Page) - This application is a product of ongoing research and various tool development of the Oxen Privacy Tech Foundation.
+https://optf.ngo/<br />
 ARM32/ARM64
 
     Lokinet is a privacy focused network anyone can access using the latest in decentralized onion routing technology.
@@ -768,7 +816,7 @@ ARM32/ARM64
     Currently the Oxen Privacy Tech Foundation offers free Lokinet exit node access at address "exit.loki". A wiki for Lokinet is located at https://wiki.oxen.io/wiki/Main_Page
 
 ### ![This is an image](https://github.com/Botspot/pi-apps/blob/master/apps/Microsoft%20Teams/icon-24.png) ***[Microsoft Teams](https://github.com/Botspot/pi-apps/tree/master/apps/Microsoft%20Teams)***
-[https://github.com/IsmaelMartinez/teams-for-linux](https://github.com/IsmaelMartinez/teams-for-linux)<br />
+[https://github.com/IsmaelMartinez/teams-for-linux](https://github.com/IsmaelMartinez/teams-for-linux) - @IsmaelMartinez on GitHub for the creation of the app.<br />
 ARM32/ARM64
 
     Microsoft Teams is a proprietary business communication platform developed by Microsoft, as part of the Microsoft 365 family of products. 
@@ -798,7 +846,7 @@ ARM32/ARM64
     To run in a terminal: speedtest
 
 ### ![This is an image](https://github.com/Botspot/pi-apps/blob/master/apps/TeamViewer%20Host/icon-24.png) ***[TeamViewer Host](https://github.com/Botspot/pi-apps/tree/master/apps/TeamViewer%20Host)***
-[https://github.com/Benmac83/Teamviewer-installer-for-pi](https://github.com/Benmac83/Teamviewer-installer-for-pi)<br />
+[https://github.com/Benmac83/Teamviewer-installer-for-pi](https://github.com/Benmac83/Teamviewer-installer-for-pi) - Credits go to @Benmac83 on the Botspot discord server<br />
 ARM32 ONLY
 
     Remote desktop server software.
@@ -816,7 +864,8 @@ ARM32/ARM64
     To run from terminal: telegram-desktop
 
 ### ![This is an image](https://github.com/Botspot/pi-apps/blob/master/apps/Web%20Apps/icon-24.png) ***[Web Apps](https://github.com/Botspot/pi-apps/tree/master/apps/Web%20Apps)***
-[https://itsfoss.com/web-app-manager-linux-mint/](https://itsfoss.com/web-app-manager-linux-mint/)<br />
+[https://itsfoss.com/web-app-manager-linux-mint/](https://itsfoss.com/web-app-manager-linux-mint/) - Phoenixbyrd for making it install successfully
+Botspot made the app.<br />
 ARM32 ONLY
 
     Run websites as if they were apps.
@@ -828,7 +877,9 @@ ARM32 ONLY
     To run in a terminal: webapp-manager
 
 ### ![This is an image](https://github.com/Botspot/pi-apps/blob/master/apps/Wechat/icon-24.png) ***[Wechat](https://github.com/Botspot/pi-apps/tree/master/apps/Wechat)***
-[https://www.wechat.com/en/](https://www.wechat.com/en/)<br />
+[https://www.wechat.com/en/](https://www.wechat.com/en/) - Install script written by RaspberryPiNews on YT
+With help from chills340 on Discord
+Script edits made by Botspot. Botspot was unable to login and test everything though.<br />
 ARM32 ONLY
 
     WeChat is a Chinese multi-purpose messaging and social media app.
@@ -839,7 +890,9 @@ ARM32 ONLY
     - Everything from gifs to emojis to images all work
 
 ### ![This is an image](https://github.com/Botspot/pi-apps/blob/master/apps/WhatsApp/icon-24.png) ***[WhatsApp](https://github.com/Botspot/pi-apps/tree/master/apps/WhatsApp)***
-[no website](no website)<br />
+[no website](no website) - Apps compiled using Nativefier and scripts written by Itai-Nelken
+Nativefier made by jiahaog.
+Thanks to Botspot for help with debugging the menu shortcut and for creating pi-apps!<br />
 ARM32/ARM64
 
     Nativefier Whatsapp Web webapp
@@ -871,7 +924,7 @@ ARM32/ARM64
     Performance is good enough on the Pi4. Turning off HD video in Zoom's settings is recommended.
 
 ### ![This is an image](https://github.com/Botspot/pi-apps/blob/master/apps/Zoom%20PWA/icon-24.png) ***[Zoom PWA](https://github.com/Botspot/pi-apps/tree/master/apps/Zoom%20PWA)***
-[https://github.com/Botspot/zoom-pwa](https://github.com/Botspot/zoom-pwa)<br />
+[https://github.com/Botspot/zoom-pwa](https://github.com/Botspot/zoom-pwa) - Botspot<br />
 ARM32/ARM64
 
     Web-app for Zoom
@@ -921,6 +974,9 @@ ARM32/ARM64
     To run: Menu -> Internet -> Falkon
 
 ### ![This is an image](https://github.com/Botspot/pi-apps/blob/master/apps/Firefox%20Rapid%20Release/icon-24.png) ***[Firefox Rapid Release](https://github.com/Botspot/pi-apps/tree/master/apps/Firefox%20Rapid%20Release)***
+Scripts made by chunky-milk
+Added to Pi-Apps by Tejas Singh YT
+Original Web-Browser made by Mozilla Foundation.<br />
 ARM32/ARM64
 
     Latest stable Mozilla Firefox version available. (Downloaded from Ubuntu Repo)
@@ -930,7 +986,7 @@ ARM32/ARM64
     To run in terminal: firefox
 
 ### ![This is an image](https://github.com/Botspot/pi-apps/blob/master/apps/Min/icon-24.png) ***[Min](https://github.com/Botspot/pi-apps/tree/master/apps/Min)***
-[https://minbrowser.org/](https://minbrowser.org/)<br />
+[https://minbrowser.org/](https://minbrowser.org/) - @ryanfortner (GitHub)<br />
 ARM32/ARM64
 
     A fast, minimal browser that protects your privacy.
@@ -939,7 +995,7 @@ ARM32/ARM64
     To run in terminal: min
 
 ### ![This is an image](https://github.com/Botspot/pi-apps/blob/master/apps/Pale%20Moon/icon-24.png) ***[Pale Moon](https://github.com/Botspot/pi-apps/tree/master/apps/Pale%20Moon)***
-[https://www.palemoon.org/](https://www.palemoon.org/)<br />
+[https://www.palemoon.org/](https://www.palemoon.org/) - Botspot<br />
 ARM32/ARM64
 
     A distant fork of Firefox, this is a lightweight and customizable web browser.
@@ -954,7 +1010,7 @@ ARM32/ARM64
     To run in terminal: palemoon
 
 ### ![This is an image](https://github.com/Botspot/pi-apps/blob/master/apps/Puffin/icon-24.png) ***[Puffin](https://github.com/Botspot/pi-apps/tree/master/apps/Puffin)***
-[https://www.puffin.com/raspberry-pi/](https://www.puffin.com/raspberry-pi/)<br />
+[https://www.puffin.com/raspberry-pi/](https://www.puffin.com/raspberry-pi/) - Botspot added this app to Pi-Apps.<br />
 ARM32 ONLY
 
     Speeds up web browsing thanks to cloud servers.
@@ -983,7 +1039,10 @@ ARM32/ARM64
     The Tor Browser is a web broswer that anonymizes your web traffic using the Tor network, making it easy to protect your identity online.
 
 ### ![This is an image](https://github.com/Botspot/pi-apps/blob/master/apps/Vivaldi/icon-24.png) ***[Vivaldi](https://github.com/Botspot/pi-apps/tree/master/apps/Vivaldi)***
-[https://vivaldi.com](https://vivaldi.com)<br />
+[https://vivaldi.com](https://vivaldi.com) - Big thanks to chunky-milk for app idea and install script:
+https://github.com/chunky-milk/pi-bashscripts-files/tree/main/vivaldi
+
+Icon, description, and everything else required by pi-apps by Itai-Nelken<br />
 ARM32/ARM64
 
     Fast. private browser with unique features.
@@ -992,7 +1051,8 @@ ARM32/ARM64
 # Multimedia
 
 ### ![This is an image](https://github.com/Botspot/pi-apps/blob/master/apps/Bongo%20Cam/icon-24.png) ***[Bongo Cam](https://github.com/Botspot/pi-apps/tree/master/apps/Bongo%20Cam)***
-[https://github.com/kuroni/bongocat-osu](https://github.com/kuroni/bongocat-osu)<br />
+[https://github.com/kuroni/bongocat-osu](https://github.com/kuroni/bongocat-osu) - Install code made by Raspberry Pi News on Youtube
+Original app made by kuromi: https://github.com/kuroni/bongocat-osu<br />
 ARM32 ONLY
 
     If you want to make a video but don't want to show your face, why not use this animated cat program?
@@ -1029,7 +1089,7 @@ ARM32 ONLY
     • Bell Satellite TV
 
 ### ![This is an image](https://github.com/Botspot/pi-apps/blob/master/apps/FreeTube/icon-24.png) ***[FreeTube](https://github.com/Botspot/pi-apps/tree/master/apps/FreeTube)***
-[https://freetubeapp.io/](https://freetubeapp.io/)<br />
+[https://freetubeapp.io/](https://freetubeapp.io/) - Installation Script and added to Pi-Apps by RPICoder<br />
 ARM32/ARM64
 
     Privacy-friendly YouTube player.
@@ -1039,7 +1099,7 @@ ARM32/ARM64
     Disabling the compositor improves playback performance.
 
 ### ![This is an image](https://github.com/Botspot/pi-apps/blob/master/apps/MuseScore/icon-24.png) ***[MuseScore](https://github.com/Botspot/pi-apps/tree/master/apps/MuseScore)***
-[https://musescore.org](https://musescore.org)<br />
+[https://musescore.org](https://musescore.org) - Botspot<br />
 ARM32/ARM64
 
     Professional music notation software
@@ -1047,7 +1107,7 @@ ARM32/ARM64
     To run in terminal: mscore
 
 ### ![This is an image](https://github.com/Botspot/pi-apps/blob/master/apps/OBS%20Studio/icon-24.png) ***[OBS Studio](https://github.com/Botspot/pi-apps/tree/master/apps/OBS%20Studio)***
-[https://obsproject.com/](https://obsproject.com/)<br />
+[https://obsproject.com/](https://obsproject.com/) - Install script made by Botspot and RPICoder :)<br />
 ARM32/ARM64
 
     Free and open source software for video recording and live streaming.
@@ -1062,13 +1122,14 @@ ARM32 ONLY
     Write code to make music. Latest version of Sonic Pi.
 
 ### ![This is an image](https://github.com/Botspot/pi-apps/blob/master/apps/WACUP%20(new%20WinAmp)/icon-24.png) ***[WACUP (new WinAmp)](https://github.com/Botspot/pi-apps/tree/master/apps/WACUP%20(new%20WinAmp))***
-[https://getwacup.com/](https://getwacup.com/)<br />
+[https://getwacup.com/](https://getwacup.com/) - Botspot for the scripts
+ralf1307 (github) issue #192 for the suggestion.<br />
 ARM32 ONLY
 
     Cross-platform audio player - emulated Windows app
 
 ### ![This is an image](https://github.com/Botspot/pi-apps/blob/master/apps/YouTubuddy/icon-24.png) ***[YouTubuddy](https://github.com/Botspot/pi-apps/tree/master/apps/YouTubuddy)***
-[https://github.com/Botspot/youtubuddy](https://github.com/Botspot/youtubuddy)<br />
+[https://github.com/Botspot/youtubuddy](https://github.com/Botspot/youtubuddy) - Botspot added this to Pi-Apps.<br />
 ARM32/ARM64
 
     Simple YouTube search engine, downloader and player.
@@ -1079,7 +1140,10 @@ ARM32/ARM64
 # Tools
 
 ### ![This is an image](https://github.com/Botspot/pi-apps/blob/master/apps/Alacritty%20Terminal/icon-24.png) ***[Alacritty Terminal](https://github.com/Botspot/pi-apps/tree/master/apps/Alacritty%20Terminal)***
-[https://github.com/alacritty/alacritty](https://github.com/alacritty/alacritty)<br />
+[https://github.com/alacritty/alacritty](https://github.com/alacritty/alacritty) - Thanks to all contributors of the Alacritty project!
+Thanks to jmcerrejon on GitHub for making the compiling scripts!
+Thanks to ryanfortner on GitHub for hosting the deb, and cycool29 for making debs!
+Thanks to Crilum on GitHib for making the scripts!<br />
 ARM32/ARM64
 
     A fast, cross-platform, OpenGL terminal emulator
@@ -1097,7 +1161,9 @@ ARM32/ARM64
     It will also fix any broken packages and dependencies. Forget about typing all update/upgrade commands  manually, when ALL IS WELL!
 
 ### ![This is an image](https://github.com/Botspot/pi-apps/blob/master/apps/AndroidBuddy/icon-24.png) ***[AndroidBuddy](https://github.com/Botspot/pi-apps/tree/master/apps/AndroidBuddy)***
-[https://gitlab.com/gazlene/droidbuddy](https://gitlab.com/gazlene/droidbuddy)<br />
+[https://gitlab.com/gazlene/droidbuddy](https://gitlab.com/gazlene/droidbuddy) - Made by gazlene#8088 on Discord
+
+Added to pi-apps by Raspberry Pi News and Botspot<br />
 ARM32/ARM64
 
     A GUI for Android device recovery and maintenance.
@@ -1112,7 +1178,10 @@ ARM32/ARM64
     - AND MORE! Check out the website for more info.
 
 ### ![This is an image](https://github.com/Botspot/pi-apps/blob/master/apps/AntiMicroX/icon-24.png) ***[AntiMicroX](https://github.com/Botspot/pi-apps/tree/master/apps/AntiMicroX)***
-[https://antimicrox.github.io/](https://antimicrox.github.io/)<br />
+[https://antimicrox.github.io/](https://antimicrox.github.io/) - Thanks to:
+ - All contributers for creating AntiMicroX.
+ - ryanfortner for his information on how to build AntiMicroX.
+ - Crilum on GitHub for writing the install/uninstall scripts.<br />
 ARM32/ARM64
 
     A graphical program used to map keyboard buttons and mouse controls to a gamepad.
@@ -1123,7 +1192,7 @@ ARM32/ARM64
     Run from Terminal: antimicrox
 
 ### ![This is an image](https://github.com/Botspot/pi-apps/blob/master/apps/Autostar/icon-24.png) ***[Autostar](https://github.com/Botspot/pi-apps/tree/master/apps/Autostar)***
-[https://github.com/Botspot/autostar](https://github.com/Botspot/autostar)<br />
+[https://github.com/Botspot/autostar](https://github.com/Botspot/autostar) - Botspot made, Botspot added.<br />
 ARM32/ARM64
 
     Simple utility to make programs run on boot. The sky's the limit.
@@ -1137,7 +1206,7 @@ ARM32/ARM64
     To run in terminal: ~/autostar/main.sh
 
 ### ![This is an image](https://github.com/Botspot/pi-apps/blob/master/apps/BalenaEtcher/icon-24.png) ***[BalenaEtcher](https://github.com/Botspot/pi-apps/tree/master/apps/BalenaEtcher)***
-[https://www.raspberrypi.org/forums/viewtopic.php?f=62&t=255205&start=25#p1564958](https://www.raspberrypi.org/forums/viewtopic.php?f=62&t=255205&start=25#p1564958)<br />
+[https://www.raspberrypi.org/forums/viewtopic.php?f=62&t=255205&start=25#p1564958](https://www.raspberrypi.org/forums/viewtopic.php?f=62&t=255205&start=25#p1564958) - Etcher .deb compiled by Itai Nelken.<br />
 ARM32/ARM64
 
     Flash SD cards with a disk image. Many file types supported.
@@ -1164,13 +1233,16 @@ ARM32/ARM64
     - Support showing debug messages
 
 ### ![This is an image](https://github.com/Botspot/pi-apps/blob/master/apps/BlockBench/icon-24.png) ***[BlockBench](https://github.com/Botspot/pi-apps/tree/master/apps/BlockBench)***
-[https://github.com/JannisX11/blockbench](https://github.com/JannisX11/blockbench)<br />
+[https://github.com/JannisX11/blockbench](https://github.com/JannisX11/blockbench) - JannisX11 (GitHub) for creating the program
+ryanfortner (GitHub) for writing scripts, and hosting the debs
+cycool29 (GitHub) for compiling debs<br />
 ARM32/ARM64
 
     Blockbench is a free, modern model editor for low-poly and boxy models with pixel art textures. Models can be exported into standardized formats, to be shared, rendered, 3D-printed, or used in game engines. There are also multiple dedicated formats for Minecraft Java and Bedrock Edition with format-specific features.
 
 ### ![This is an image](https://github.com/Botspot/pi-apps/blob/master/apps/Box64/icon-24.png) ***[Box64](https://github.com/Botspot/pi-apps/tree/master/apps/Box64)***
-[https://github.com/ptitSeb/box64](https://github.com/ptitSeb/box64)<br />
+[https://github.com/ptitSeb/box64](https://github.com/ptitSeb/box64) - ptitseb for creating box64
+debs made by @ryanfortner (GitHub)<br />
 ARM64 ONLY
 
     Easily emulate x86_64 linux apps on Raspberry Pi.
@@ -1180,7 +1252,7 @@ ARM64 ONLY
     Because Box64 uses the native versions of some "system" libraries, like libc, libm, SDL, and OpenGL, it's easy to integrate and use with most applications, and performance can be surprisingly high in many cases.
 
 ### ![This is an image](https://github.com/Botspot/pi-apps/blob/master/apps/Box86/icon-24.png) ***[Box86](https://github.com/Botspot/pi-apps/tree/master/apps/Box86)***
-[https://github.com/ptitSeb/box86](https://github.com/ptitSeb/box86)<br />
+[https://github.com/ptitSeb/box86](https://github.com/ptitSeb/box86) - Itai-Nelken for his box86 debs and script creation<br />
 ARM32 ONLY
 
     Easily emulate x86 linux apps on Raspberry Pi.
@@ -1189,7 +1261,9 @@ ARM32 ONLY
     Box86 now integrates a DynaRec (dynamic recompiler) for the ARM platform, providing a speed boost between 5 to 10 times faster than only using the interpreter.
 
 ### ![This is an image](https://github.com/Botspot/pi-apps/blob/master/apps/btop++/icon-24.png) ***[btop++](https://github.com/Botspot/pi-apps/tree/master/apps/btop++)***
-[https://github.com/aristocratos/btop](https://github.com/aristocratos/btop)<br />
+[https://github.com/aristocratos/btop](https://github.com/aristocratos/btop) - Thanks to:
+ - aristocratos and all contributers.
+ - Crilum on GitHub for writing the scripts.<br />
 ARM32/ARM64
 
     Awesome terminal resource monitor and task manager, similar to htop.
@@ -1224,7 +1298,8 @@ ARM32/ARM64
     To run in a terminal: /home/pi/CommanderPi/src/start.sh
 
 ### ![This is an image](https://github.com/Botspot/pi-apps/blob/master/apps/FF%20Multi%20Converter/icon-24.png) ***[FF Multi Converter](https://github.com/Botspot/pi-apps/tree/master/apps/FF%20Multi%20Converter)***
-[https://sites.google.com/site/ffmulticonverter/](https://sites.google.com/site/ffmulticonverter/)<br />
+[https://sites.google.com/site/ffmulticonverter/](https://sites.google.com/site/ffmulticonverter/) - Thanks to Crilum on GitHub for writing the scripts.
+Thanks to ilstad on GitHub and all Contributors for creating FF Multi Converter!<br />
 ARM32/ARM64
 
     FF Multi Converter is a simple graphical application for Linux which enables you to convert audio,
@@ -1240,7 +1315,10 @@ ARM32/ARM64
     Run from Terminal: ffmulticonverter
 
 ### ![This is an image](https://github.com/Botspot/pi-apps/blob/master/apps/Flameshot/icon-24.png) ***[Flameshot](https://github.com/Botspot/pi-apps/tree/master/apps/Flameshot)***
-[https://flameshot.org/](https://flameshot.org/)<br />
+[https://flameshot.org/](https://flameshot.org/) - Flameshot.org for creating the tool + all github contributors
+CleanMachine1 for the install scripts and suggestion
+Itai-Nelken for finding the .deb files for installing
+Chunky-Milk for hosting the .deb file in their Github<br />
 ARM32/ARM64
 
     A simple tool to take screenshots of your screen or just parts of the screen. It is similar to Microsoft's Snipping Tool.
@@ -1261,7 +1339,7 @@ ARM32/ARM64
     To run in terminal: geekbench
 
 ### ![This is an image](https://github.com/Botspot/pi-apps/blob/master/apps/Github-CLI/icon-24.png) ***[Github-CLI](https://github.com/Botspot/pi-apps/tree/master/apps/Github-CLI)***
-[https://cli.github.com/](https://cli.github.com/)<br />
+[https://cli.github.com/](https://cli.github.com/) - Added to pi-apps by Itai-Nelken<br />
 ARM32/ARM64
 
     gh is GitHub on the command line.
@@ -1280,7 +1358,7 @@ ARM32 ONLY
     To launch: Menu -> Applications -> 
 
 ### ![This is an image](https://github.com/Botspot/pi-apps/blob/master/apps/Imager/icon-24.png) ***[Imager](https://github.com/Botspot/pi-apps/tree/master/apps/Imager)***
-[https://www.raspberrypi.org/blog/raspberry-pi-imager-imaging-utility](https://www.raspberrypi.org/blog/raspberry-pi-imager-imaging-utility)<br />
+[https://www.raspberrypi.org/blog/raspberry-pi-imager-imaging-utility](https://www.raspberrypi.org/blog/raspberry-pi-imager-imaging-utility) - Botspot<br />
 ARM32/ARM64
 
     Raspberry Pi's official SD card imaging utility.
@@ -1289,14 +1367,14 @@ ARM32/ARM64
     To run in terminal: rpi-imager
 
 ### ![This is an image](https://github.com/Botspot/pi-apps/blob/master/apps/Mission%20Planner/icon-24.png) ***[Mission Planner](https://github.com/Botspot/pi-apps/tree/master/apps/Mission%20Planner)***
-[https://ardupilot.org/planner/](https://ardupilot.org/planner/)<br />
+[https://ardupilot.org/planner/](https://ardupilot.org/planner/) - Botspot made this app.<br />
 ARM32/ARM64
 
     Software used to control autonomous vehicles.
     Mission Planner is a free, open-source ground station for communicating with autonomous aircraft, vehicles, or boats running Ardupilot firmware. It's used to monitor such vehicles, view logs, and create waypoint missions.
 
 ### ![This is an image](https://github.com/Botspot/pi-apps/blob/master/apps/Nautilus/icon-24.png) ***[Nautilus](https://github.com/Botspot/pi-apps/tree/master/apps/Nautilus)***
-[https://wiki.gnome.org/Apps/Files](https://wiki.gnome.org/Apps/Files)<br />
+[https://wiki.gnome.org/Apps/Files](https://wiki.gnome.org/Apps/Files) - Botspot<br />
 ARM32/ARM64
 
     Feature-rich file manager for the GNOME desktop
@@ -1304,7 +1382,8 @@ ARM32/ARM64
     To run in terminal: nautilus
 
 ### ![This is an image](https://github.com/Botspot/pi-apps/blob/master/apps/Node.js/icon-24.png) ***[Node.js](https://github.com/Botspot/pi-apps/tree/master/apps/Node.js)***
-[https://nodesource.com/](https://nodesource.com/)<br />
+[https://nodesource.com/](https://nodesource.com/) - Script by ilobilo
+Script improved by Itai-Nelken<br />
 ARM32/ARM64
 
     JavaScript code outside a web browser.
@@ -1312,6 +1391,7 @@ ARM32/ARM64
     As usual, this app will keep it updated.
 
 ### ![This is an image](https://github.com/Botspot/pi-apps/blob/master/apps/Pi-Apps%20Terminal%20Plugin%20(bash)/icon-24.png) ***[Pi-Apps Terminal Plugin (bash)](https://github.com/Botspot/pi-apps/tree/master/apps/Pi-Apps%20Terminal%20Plugin%20(bash))***
+Created and added to pi-apps by Itai-Nelken<br />
 ARM32/ARM64
 
     Pi-apps terminal is a script that lets you use pi-apps from the terminal, its written in bash.
@@ -1333,7 +1413,7 @@ ARM32/ARM64
     and it makes life easier by eliminating the use of quotes for apps with a space in their name (unless you are using 'multi-install' or 'multi-uninstall').
 
 ### ![This is an image](https://github.com/Botspot/pi-apps/blob/master/apps/Pi-Apps%20Terminal%20Plugin%20(python)/icon-24.png) ***[Pi-Apps Terminal Plugin (python)](https://github.com/Botspot/pi-apps/tree/master/apps/Pi-Apps%20Terminal%20Plugin%20(python))***
-[https://github.com/techcoder20/PiAppsTerminalAdvanced](https://github.com/techcoder20/PiAppsTerminalAdvanced)<br />
+[https://github.com/techcoder20/PiAppsTerminalAdvanced](https://github.com/techcoder20/PiAppsTerminalAdvanced) - App made by and added to pi-apps by RPICoder<br />
 ARM32 ONLY
 
     This is a terminal version of pi apps but with more features.
@@ -1392,7 +1472,8 @@ ARM32/ARM64
     To run in a terminal: pisafe
 
 ### ![This is an image](https://github.com/Botspot/pi-apps/blob/master/apps/QEMU/icon-24.png) ***[QEMU](https://github.com/Botspot/pi-apps/tree/master/apps/QEMU)***
-[https://www.qemu.org/](https://www.qemu.org/)<br />
+[https://www.qemu.org/](https://www.qemu.org/) - Added to Pi-Apps by Itai-Nelken
+debs compiled and packaged using QEMU2DEB (tool by Itai-Nelken) by ryanfortner.<br />
 ARM32/ARM64
 
     QEMU is a generic and open source machine emulator and virtualizer.
@@ -1417,7 +1498,7 @@ ARM32/ARM64
     Screen mirror over USB or wireless ADB
 
 ### ![This is an image](https://github.com/Botspot/pi-apps/blob/master/apps/Screenshot/icon-24.png) ***[Screenshot](https://github.com/Botspot/pi-apps/tree/master/apps/Screenshot)***
-[https://apps.gnome.org/app/org.gnome.Screenshot](https://apps.gnome.org/app/org.gnome.Screenshot)<br />
+[https://apps.gnome.org/app/org.gnome.Screenshot](https://apps.gnome.org/app/org.gnome.Screenshot) - Botspot<br />
 ARM32/ARM64
 
     Simple interface for capturing screenshots, similar to the Windows Snipping Tool.
@@ -1425,7 +1506,7 @@ ARM32/ARM64
     To run in terminal: gnome-screenshot
 
 ### ![This is an image](https://github.com/Botspot/pi-apps/blob/master/apps/Snapdrop/icon-24.png) ***[Snapdrop](https://github.com/Botspot/pi-apps/tree/master/apps/Snapdrop)***
-[https://github.com/RobinLinus/snapdrop](https://github.com/RobinLinus/snapdrop)<br />
+[https://github.com/RobinLinus/snapdrop](https://github.com/RobinLinus/snapdrop) - Added by @ryanfortner (Github)<br />
 ARM32/ARM64
 
     Share files with nearby devices on the local network. Inspired by Apple's Airdrop.
@@ -1434,14 +1515,14 @@ ARM32/ARM64
     Now drag and drop files to the website, and the other device will see the files and download them.
 
 ### ![This is an image](https://github.com/Botspot/pi-apps/blob/master/apps/Snap%20Store/icon-24.png) ***[Snap Store](https://github.com/Botspot/pi-apps/tree/master/apps/Snap%20Store)***
-[https://snapcraft.io/store](https://snapcraft.io/store)<br />
+[https://snapcraft.io/store](https://snapcraft.io/store) - Installation script and made by RPICoder<br />
 ARM32/ARM64
 
     Snaps are app packages for desktop, cloud and IoT that are easy to install, secure, cross‐platform and dependency‐free.
     Snaps are discoverable and installable from the Snap Store, the app store for Linux with an audience of millions.
 
 ### ![This is an image](https://github.com/Botspot/pi-apps/blob/master/apps/Synaptic/icon-24.png) ***[Synaptic](https://github.com/Botspot/pi-apps/tree/master/apps/Synaptic)***
-[https://www.lifewire.com/guide-to-synaptic-package-manager-220570y](https://www.lifewire.com/guide-to-synaptic-package-manager-220570y)<br />
+[https://www.lifewire.com/guide-to-synaptic-package-manager-220570y](https://www.lifewire.com/guide-to-synaptic-package-manager-220570y) - Botspot<br />
 ARM32/ARM64
 
     Advanced APT-package-management tool
@@ -1449,7 +1530,8 @@ ARM32/ARM64
     To run in terminal: sudo synaptic
 
 ### ![This is an image](https://github.com/Botspot/pi-apps/blob/master/apps/Sysmon/icon-24.png) ***[Sysmon](https://github.com/Botspot/pi-apps/tree/master/apps/Sysmon)***
-[https://github.com/t0xic0der/sysmon](https://github.com/t0xic0der/sysmon)<br />
+[https://github.com/t0xic0der/sysmon](https://github.com/t0xic0der/sysmon) - @t0xic0der on GitHub for the creation of the app
+@ryanfortner on GitHub for the scripts<br />
 ARM32/ARM64
 
     Monitor your Raspberry Pi using a web browser on another computer.
@@ -1460,7 +1542,9 @@ ARM32/ARM64
     As mentioned earlier, the website is only visible to computers in the local network.
 
 ### ![This is an image](https://github.com/Botspot/pi-apps/blob/master/apps/Temps/icon-24.png) ***[Temps](https://github.com/Botspot/pi-apps/tree/master/apps/Temps)***
-[https://github.com/musicpro/temps](https://github.com/musicpro/temps)<br />
+[https://github.com/musicpro/temps](https://github.com/musicpro/temps) - Thanks to Crilum on GitHub for making the scripts.
+Thanks to jackd248 on GitHub for the original temps.
+Thanks to promusic on GitHub for forking and continuing development on this awesome app!<br />
 ARM32/ARM64
 
     Temps is a modern and minimal menubar application based on Electron with actual weather information and forecast.
@@ -1470,7 +1554,12 @@ ARM32/ARM64
     
 
 ### ![This is an image](https://github.com/Botspot/pi-apps/blob/master/apps/Timeshift/icon-24.png) ***[Timeshift](https://github.com/Botspot/pi-apps/tree/master/apps/Timeshift)***
-[https://github.com/teejee2008/timeshift](https://github.com/teejee2008/timeshift)<br />
+[https://github.com/teejee2008/timeshift](https://github.com/teejee2008/timeshift) - app created by: teejee2008 
+https://github.com/teejee2008/
+
+Added to pi-apps by: Itai-Nelken
+https://github.com/Itai-Nelken/
+https://bit.ly/raspberry-pi-stuff-YT<br />
 ARM32/ARM64
 
     System restore tool for Linux that provides functionality similar to the System Restore feature in Windows and the Time Machine tool in Mac OS.
@@ -1479,7 +1568,8 @@ ARM32/ARM64
     to run from terminal: timeshift
 
 ### ![This is an image](https://github.com/Botspot/pi-apps/blob/master/apps/tldr/icon-24.png) ***[tldr](https://github.com/Botspot/pi-apps/tree/master/apps/tldr)***
-[https://github.com/dbrgn/tealdeer](https://github.com/dbrgn/tealdeer)<br />
+[https://github.com/dbrgn/tealdeer](https://github.com/dbrgn/tealdeer) - Ported to pi-apps by Raspberry Pi News on youtube
+Made by the community at https://github.com/tldr-pages/tldr<br />
 ARM32/ARM64
 
     The tldr project is a collection of community-maintained help pages for command-line tools, that aims to be a simpler, more approachable complement to traditional man pages.
@@ -1509,7 +1599,8 @@ ARM32/ARM64
     To run from terminal, type: usbimager.
 
 ### ![This is an image](https://github.com/Botspot/pi-apps/blob/master/apps/VeraCrypt/icon-24.png) ***[VeraCrypt](https://github.com/Botspot/pi-apps/tree/master/apps/VeraCrypt)***
-[https://www.veracrypt.fr/en/Documentation.html](https://www.veracrypt.fr/en/Documentation.html)<br />
+[https://www.veracrypt.fr/en/Documentation.html](https://www.veracrypt.fr/en/Documentation.html) - nielsbaloe on Github suggested this be added.
+Botspot added it.<br />
 ARM32 ONLY
 
     Open source disk encryption software
@@ -1523,7 +1614,7 @@ ARM32 ONLY
     - More information about the features of VeraCrypt may be found in the documentation.
 
 ### ![This is an image](https://github.com/Botspot/pi-apps/blob/master/apps/Windows%20Flasher/icon-24.png) ***[Windows Flasher](https://github.com/Botspot/pi-apps/tree/master/apps/Windows%20Flasher)***
-[https://github.com/Botspot/wor-flasher](https://github.com/Botspot/wor-flasher)<br />
+[https://github.com/Botspot/wor-flasher](https://github.com/Botspot/wor-flasher) - Botspot<br />
 ARM32/ARM64
 
     Install Windows 10 or Windows 11 on a Raspberry Pi SD card.
@@ -1544,7 +1635,7 @@ ARM32/ARM64
     If you encounter problems, we recommend you run WoR-flasher in a terminal to catch any errors.
 
 ### ![This is an image](https://github.com/Botspot/pi-apps/blob/master/apps/Wine%20(x86)/icon-24.png) ***[Wine (x86)](https://github.com/Botspot/pi-apps/tree/master/apps/Wine%20(x86))***
-[https://www.winehq.org/](https://www.winehq.org/)<br />
+[https://www.winehq.org/](https://www.winehq.org/) - Script by Itai-Nelken and Botspot<br />
 ARM32 ONLY
 
     Run x86 Windows apps with a box86-emulated version of x86 wine.
