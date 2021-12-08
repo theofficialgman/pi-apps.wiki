@@ -1555,11 +1555,3 @@ ARM32 ONLY
     Note: the applications installed with wine will appear under the wine category in the main menu, and they will stay there even after uninstalling wine.
     
     Need support with running a game or app with wine and box86? Ask it on the Pi Labs Discord: https://discord.gg/JKNQXprqUd
-# hidden
-
-### ![This is an image](https://github.com/Botspot/pi-apps/blob/master/apps/template/icon-24.png) ***[template](https://github.com/Botspot/pi-apps/tree/master/apps/template)***
-ARM32/ARM64
-
-    Short description on this first line. This will be the tooltip.
-    Be sure to mention HOW TO RUN this app, both from the menu and from a terminal.
-    Describe how to use this app, and any outstanding features it has.
