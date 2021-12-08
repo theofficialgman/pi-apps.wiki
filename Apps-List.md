@@ -1,6 +1,6 @@
 # Appearance
 
-### ![This is an image](https://github.com/Botspot/pi-apps/blob/master/apps/Color%20Emoji%20font/icon-24.png) ***[Color Emoji font](https://github.com/Botspot/pi-apps/tree/master/apps/Color%20Emoji%20font)***
+### ![This is an image](https://github.com/Botspot/pi-apps/blob/master/apps/Color%20Emoji%20font/icon-64.png) ***[Color Emoji font](https://github.com/Botspot/pi-apps/tree/master/apps/Color%20Emoji%20font)***
 ARM32/ARM64
 
     Installs two fonts to display all emojis in the Unicode Emoji 13.0.
@@ -603,7 +603,8 @@ https://www.lunarclient.com/ - Lunar Client is developed by MoonsworthLLC
 The ARM fork of Lunar Client is maintained by gl91306 on Github: https://github.com/gl91306/lunar
 ARM lwjgl libs uploaded by rpiMike on the Raspberry Pi Forums
 Install script written by RaspberryPiNews on Youtube/mobilegmYT on Github
-Scripts re-written by Botspot<br />
+Scripts re-written by Botspot
+<br />
 ARM32/ARM64
 
     Minecraft Java - now supports Microsoft accounts and Optifine!
