@@ -321,9 +321,7 @@ ARM32 ONLY
     This app runs with the help of box86 and wine.
 
 ### ![This is an image](https://github.com/Botspot/pi-apps/blob/master/apps/OpenSCAD/icon-24.png) ***[OpenSCAD](https://github.com/Botspot/pi-apps/tree/master/apps/OpenSCAD)***
-[http://www.openscad.org/
-https://github.com/koendv/openscad-raspberrypi](http://www.openscad.org/
-https://github.com/koendv/openscad-raspberrypi)<br />
+[http://www.openscad.org/](http://www.openscad.org/)<br />
 ARM32/ARM64
 
     OpenSCAD is software for creating solid 3D CAD models.
@@ -890,7 +888,7 @@ ARM32 ONLY
     - Everything from gifs to emojis to images all work
 
 ### ![This is an image](https://github.com/Botspot/pi-apps/blob/master/apps/WhatsApp/icon-24.png) ***[WhatsApp](https://github.com/Botspot/pi-apps/tree/master/apps/WhatsApp)***
-[no website](no website) - Apps compiled using Nativefier and scripts written by Itai-Nelken
+[no](no) - Apps compiled using Nativefier and scripts written by Itai-Nelken
 Nativefier made by jiahaog.
 Thanks to Botspot for help with debugging the menu shortcut and for creating pi-apps!<br />
 ARM32/ARM64
