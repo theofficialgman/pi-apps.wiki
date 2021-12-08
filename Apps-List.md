@@ -18,7 +18,7 @@ ARM32/ARM64
     To run in a terminal: conky
 
 ### ![This is an image](https://github.com/Botspot/pi-apps/blob/master/apps/Conky%20Rings/icon-24.png) ***[Conky Rings](https://github.com/Botspot/pi-apps/tree/master/apps/Conky%20Rings)***
-[https://github.com/Botspot/rpi_conky](https://github.com/Botspot/rpi_conky)
+[https://github.com/Botspot/rpi_conky](https://github.com/Botspot/rpi_conky)<br />
 ARM32/ARM64
 
     Animated gauges and graphs of your system, on your desktop.
