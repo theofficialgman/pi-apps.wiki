@@ -1,24 +1,24 @@
 # Appearance
 
-### ***[Color Emoji font](https://github.com/Botspot/pi-apps/tree/master/apps/Color%20Emoji%20font)*** ![This is an image](https://github.com/Botspot/pi-apps/tree/master/apps/Color%20Emoji%20font/icon-24.png)
+### ***[Color Emoji font](https://github.com/Botspot/pi-apps/tree/master/apps/Color%20Emoji%20font)*** ![This is an image](https://github.com/Botspot/pi-apps/blob/master/apps/Color%20Emoji%20font/icon-24.png)
 
     Installs two fonts to display all emojis in the Unicode Emoji 13.0.
     This installs Noto Color Emoji font.
     To test if it works, go to: https://tmh.conlang.org/emoji-language/all-emoji.html
 
-### ***[Conky](https://github.com/Botspot/pi-apps/tree/master/apps/Conky)*** ![This is an image](https://github.com/Botspot/pi-apps/tree/master/apps/Conky/icon-24.png)
+### ***[Conky](https://github.com/Botspot/pi-apps/tree/master/apps/Conky)*** ![This is an image](https://github.com/Botspot/pi-apps/blob/master/apps/Conky/icon-24.png)
 
     Monitors CPU, RAM, disk usage, and more.
     This sits on your desktop, refreshing once a second, with pretty graphs showing you all you need to know.
     To run: it should autostart on boot.
     To run in a terminal: conky
 
-### ***[Conky Rings](https://github.com/Botspot/pi-apps/tree/master/apps/Conky%20Rings)*** ![This is an image](https://github.com/Botspot/pi-apps/tree/master/apps/Conky%20Rings/icon-24.png)
+### ***[Conky Rings](https://github.com/Botspot/pi-apps/tree/master/apps/Conky%20Rings)*** ![This is an image](https://github.com/Botspot/pi-apps/blob/master/apps/Conky%20Rings/icon-24.png)
 
     Animated gauges and graphs of your system, on your desktop.
     Displays system uptime, core-specific CPU usage, CPU speed, CPU temperature, top 5 processes by CPU usage, storage usage for boot and root partitions, RAM usage, SWAP usage, top 5 processes by RAM usage, and describes the current Linux environment.
 
-### ***[Cool Retro Term](https://github.com/Botspot/pi-apps/tree/master/apps/Cool%20Retro%20Term)*** ![This is an image](https://github.com/Botspot/pi-apps/tree/master/apps/Cool%20Retro%20Term/icon-24.png)
+### ***[Cool Retro Term](https://github.com/Botspot/pi-apps/tree/master/apps/Cool%20Retro%20Term)*** ![This is an image](https://github.com/Botspot/pi-apps/blob/master/apps/Cool%20Retro%20Term/icon-24.png)
 
     Simulates an old CRT terminal.
     This is fully hardware accelerated as long as your Fake KMS GPU driver is enabled.
@@ -27,7 +27,7 @@
     To run: Menu -> System Tools -> Cool Retro Term
     To run in terminal: ~/cool-retro-term/cool-retro-term
 
-### ***[eDEX-UI](https://github.com/Botspot/pi-apps/tree/master/apps/eDEX-UI)*** ![This is an image](https://github.com/Botspot/pi-apps/tree/master/apps/eDEX-UI/icon-24.png)
+### ***[eDEX-UI](https://github.com/Botspot/pi-apps/tree/master/apps/eDEX-UI)*** ![This is an image](https://github.com/Botspot/pi-apps/blob/master/apps/eDEX-UI/icon-24.png)
 
     Futuristic hacker terminal
     Inspired from Hollywood, this terminal is beautiful to look at and will impress your friends. It's a fully-functional bash terminal, system monitor, file manager, and on-screen keyboard, all in one fullscreen window.
@@ -40,26 +40,26 @@
     
     Novaspirit Tech made an excellent walkthrough video a while ago: https://www.youtube.com/watch?v=DJOAmYlDQuM
 
-### ***[Geany Dark Mode](https://github.com/Botspot/pi-apps/tree/master/apps/Geany%20Dark%20Mode)*** ![This is an image](https://github.com/Botspot/pi-apps/tree/master/apps/Geany%20Dark%20Mode/icon-24.png)
+### ***[Geany Dark Mode](https://github.com/Botspot/pi-apps/tree/master/apps/Geany%20Dark%20Mode)*** ![This is an image](https://github.com/Botspot/pi-apps/blob/master/apps/Geany%20Dark%20Mode/icon-24.png)
 
     Proper appearance theme for the Geany text editor.
     Geany's default color scheme looks horrible. Fortunately, this app will make it look good.
     By default, this will apply the "spyder-dark" theme, (Botspot's favorite!), but it will also install many other themes to try out as well. To switch themes in Geany: View -> Change Color Scheme.
 
-### ***[Libreoffice MS theme](https://github.com/Botspot/pi-apps/tree/master/apps/Libreoffice%20MS%20theme)*** ![This is an image](https://github.com/Botspot/pi-apps/tree/master/apps/Libreoffice%20MS%20theme/icon-24.png)
+### ***[Libreoffice MS theme](https://github.com/Botspot/pi-apps/tree/master/apps/Libreoffice%20MS%20theme)*** ![This is an image](https://github.com/Botspot/pi-apps/blob/master/apps/Libreoffice%20MS%20theme/icon-24.png)
 
     Make Libreoffice to look like Microsoft office - icon theme and tabbed interface.
     The icon theme was obtained from here: https://www.deviantart.com/charliecnr/art/Office-2013-theme-for-LibreOffice-512127527
     And the tabbed interface is a hidden feature within Libreoffice.
     Currently, the tabbed interface works for Calc, Impress, and Writer. Base and Math don't support it, and it doesn't display correctly on Draw for some reason.
 
-### ***[Lightpad](https://github.com/Botspot/pi-apps/tree/master/apps/Lightpad)*** ![This is an image](https://github.com/Botspot/pi-apps/tree/master/apps/Lightpad/icon-24.png)
+### ***[Lightpad](https://github.com/Botspot/pi-apps/tree/master/apps/Lightpad)*** ![This is an image](https://github.com/Botspot/pi-apps/blob/master/apps/Lightpad/icon-24.png)
 
     LightPad is a lightweight, simple and powerful application launcher.
     To run: Menu -> Accessories -> Lightpad
     To run in a terminal: com.github.libredeb.lightpad
 
-### ***[Mac OS Theme](https://github.com/Botspot/pi-apps/tree/master/apps/Mac%20OS%20Theme)*** ![This is an image](https://github.com/Botspot/pi-apps/tree/master/apps/Mac%20OS%20Theme/icon-24.png)
+### ***[Mac OS Theme](https://github.com/Botspot/pi-apps/tree/master/apps/Mac%20OS%20Theme)*** ![This is an image](https://github.com/Botspot/pi-apps/blob/master/apps/Mac%20OS%20Theme/icon-24.png)
 
     Realistic Light/Dark Mac OS Big Sur appearance theme. Uses XFCE desktop.
     This is a bash script that will make your plain Raspberry Pi OS LXDE desktop look similar to MacOSBigSur. You can switch between light and dark themes using the themeconverter.
@@ -67,7 +67,7 @@
     To run in a terminal: themeconverter
     Uninstalling this app should restore all of your original theme configuration. If something breaks due to this theme, please report it.
 
-### ***[Oomox Theme Designer](https://github.com/Botspot/pi-apps/tree/master/apps/Oomox%20Theme%20Designer)*** ![This is an image](https://github.com/Botspot/pi-apps/tree/master/apps/Oomox%20Theme%20Designer/icon-24.png)
+### ***[Oomox Theme Designer](https://github.com/Botspot/pi-apps/tree/master/apps/Oomox%20Theme%20Designer)*** ![This is an image](https://github.com/Botspot/pi-apps/blob/master/apps/Oomox%20Theme%20Designer/icon-24.png)
 
     A tool to customize icons, xrdb and GTK themes. 
     
@@ -78,7 +78,7 @@
     To run: Menu -> Graphics -> Oomox Theme Designer
     To run in a terminal: oomox-gui
 
-### ***[Powerline-Shell](https://github.com/Botspot/pi-apps/tree/master/apps/Powerline-Shell)*** ![This is an image](https://github.com/Botspot/pi-apps/tree/master/apps/Powerline-Shell/icon-24.png)
+### ***[Powerline-Shell](https://github.com/Botspot/pi-apps/tree/master/apps/Powerline-Shell)*** ![This is an image](https://github.com/Botspot/pi-apps/blob/master/apps/Powerline-Shell/icon-24.png)
 
     A beautiful and useful prompt generator for Bash, ZSH, Fish, and tcsh:
     
@@ -88,17 +88,17 @@
     -Shows the current Python virtualenv environment
     -It's easy to customize and extend.
 
-### ***[Ulauncher](https://github.com/Botspot/pi-apps/tree/master/apps/Ulauncher)*** ![This is an image](https://github.com/Botspot/pi-apps/tree/master/apps/Ulauncher/icon-24.png)
+### ***[Ulauncher](https://github.com/Botspot/pi-apps/tree/master/apps/Ulauncher)*** ![This is an image](https://github.com/Botspot/pi-apps/blob/master/apps/Ulauncher/icon-24.png)
 
     All-in-one application launcher, Google search engine, calculator, file manager...
     This is the best app launcher I've ever seen, though it can be a bit slow when searching. - Botspot
 
-### ***[Windows 10 Theme](https://github.com/Botspot/pi-apps/tree/master/apps/Windows%2010%20Theme)*** ![This is an image](https://github.com/Botspot/pi-apps/tree/master/apps/Windows%2010%20Theme/icon-24.png)
+### ***[Windows 10 Theme](https://github.com/Botspot/pi-apps/tree/master/apps/Windows%2010%20Theme)*** ![This is an image](https://github.com/Botspot/pi-apps/blob/master/apps/Windows%2010%20Theme/icon-24.png)
 
     Make Raspberry Pi OS look as close to Windows 10 as possible.
     Installs an icon theme, GTK theme, openbox theme, mouse cursor theme, window shadows, window fading, desktop background and custom panel.
 
-### ***[Windows Screensavers](https://github.com/Botspot/pi-apps/tree/master/apps/Windows%20Screensavers)*** ![This is an image](https://github.com/Botspot/pi-apps/tree/master/apps/Windows%20Screensavers/icon-24.png)
+### ***[Windows Screensavers](https://github.com/Botspot/pi-apps/tree/master/apps/Windows%20Screensavers)*** ![This is an image](https://github.com/Botspot/pi-apps/blob/master/apps/Windows%20Screensavers/icon-24.png)
 
     14 Windows screensavers that run well on Raspberry Pi.
     
@@ -112,7 +112,7 @@
     
     In addition to the Windows Screensavers, Botspot's Screensaver GUI also allows convenient installation of GPU-accelerated Xscreensaver, preset to enable the best ones out of 230 screensavers.
 
-### ***[XSnow](https://github.com/Botspot/pi-apps/tree/master/apps/XSnow)*** ![This is an image](https://github.com/Botspot/pi-apps/tree/master/apps/XSnow/icon-24.png)
+### ***[XSnow](https://github.com/Botspot/pi-apps/tree/master/apps/XSnow)*** ![This is an image](https://github.com/Botspot/pi-apps/blob/master/apps/XSnow/icon-24.png)
 
     This turns your desktop wallpaper into an animated winter wonderland!
     Features falling snowflakes, flying birds, scenery like trees and deer, the moon, Santa, flapping birds, and more.
@@ -122,14 +122,14 @@
     To run in terminal: xsnow
 # Editors
 
-### ***[Arduino](https://github.com/Botspot/pi-apps/tree/master/apps/Arduino)*** ![This is an image](https://github.com/Botspot/pi-apps/tree/master/apps/Arduino/icon-24.png)
+### ***[Arduino](https://github.com/Botspot/pi-apps/tree/master/apps/Arduino)*** ![This is an image](https://github.com/Botspot/pi-apps/blob/master/apps/Arduino/icon-24.png)
 
     Latest version of Arduino IDE. Not outdated like the repository's Arduino IDE.
     Use this to flash your code to Arduino microprocessors.
     To run: Menu -> Programming -> Arduino IDE.
     To run in a terminal: /home/pi/arduino-1.8.13/arduino
 
-### ***[BlockPi](https://github.com/Botspot/pi-apps/tree/master/apps/BlockPi)*** ![This is an image](https://github.com/Botspot/pi-apps/tree/master/apps/BlockPi/icon-24.png)
+### ***[BlockPi](https://github.com/Botspot/pi-apps/tree/master/apps/BlockPi)*** ![This is an image](https://github.com/Botspot/pi-apps/blob/master/apps/BlockPi/icon-24.png)
 
     Create python programs using drag-n-drop blocks
     A visual programming editor app for Raspberry Pi, built on Google Blockly, made for RPi users or kids to learn coding.
@@ -137,7 +137,7 @@
     To run: Menu -> Programming -> BlockPi
     To run in a terminal: /opt/BlockPi/blockpi
 
-### ***[Boxy SVG](https://github.com/Botspot/pi-apps/tree/master/apps/Boxy%20SVG)*** ![This is an image](https://github.com/Botspot/pi-apps/tree/master/apps/Boxy%20SVG/icon-24.png)
+### ***[Boxy SVG](https://github.com/Botspot/pi-apps/tree/master/apps/Boxy%20SVG)*** ![This is an image](https://github.com/Botspot/pi-apps/blob/master/apps/Boxy%20SVG/icon-24.png)
 
     The best vector graphics image editor for Raspberry Pi.
     Finally, the full version of Boxy SVG has arrived! This installs the Boxy SVG offline Chrome App onto your existing Chromium Browser.
@@ -145,19 +145,19 @@
     
     If you have a problem using Boxy SVG, please report it on Botspot's github page, not to the Boxy SVG website! If there's too many RPi-based bug reports, the Boxy SVG dev may withdraw his permission for it to be on Pi-Apps, and nobody wants that to happen.
 
-### ***[Codex](https://github.com/Botspot/pi-apps/tree/master/apps/Codex)*** ![This is an image](https://github.com/Botspot/pi-apps/tree/master/apps/Codex/icon-24.png)
+### ***[Codex](https://github.com/Botspot/pi-apps/tree/master/apps/Codex)*** ![This is an image](https://github.com/Botspot/pi-apps/blob/master/apps/Codex/icon-24.png)
 
     A free note-taking software for programmers and Computer Science students.
     
     To run: Menu -> Accessories -> Codex
 
-### ***[Cura](https://github.com/Botspot/pi-apps/tree/master/apps/Cura)*** ![This is an image](https://github.com/Botspot/pi-apps/tree/master/apps/Cura/icon-24.png)
+### ***[Cura](https://github.com/Botspot/pi-apps/tree/master/apps/Cura)*** ![This is an image](https://github.com/Botspot/pi-apps/blob/master/apps/Cura/icon-24.png)
 
     Takes a 3D model and slices it for use in a 3D printer.
     To run: Menu -> Programming -> Ultimaker Cura
     To run in a terminal: ~/Cura.AppImage
 
-### ***[Drawing](https://github.com/Botspot/pi-apps/tree/master/apps/Drawing)*** ![This is an image](https://github.com/Botspot/pi-apps/tree/master/apps/Drawing/icon-24.png)
+### ***[Drawing](https://github.com/Botspot/pi-apps/tree/master/apps/Drawing)*** ![This is an image](https://github.com/Botspot/pi-apps/blob/master/apps/Drawing/icon-24.png)
 
     Simple program used to hand-draw png images.
     
@@ -167,7 +167,7 @@
     Note: This serves a different purpose than Microsoft Paint. If you want a Paint-style tool, install Kolourpaint:
     sudo apt install kolourpaint
 
-### ***[Eagle CAD](https://github.com/Botspot/pi-apps/tree/master/apps/Eagle%20CAD)*** ![This is an image](https://github.com/Botspot/pi-apps/tree/master/apps/Eagle%20CAD/icon-24.png)
+### ***[Eagle CAD](https://github.com/Botspot/pi-apps/tree/master/apps/Eagle%20CAD)*** ![This is an image](https://github.com/Botspot/pi-apps/blob/master/apps/Eagle%20CAD/icon-24.png)
 
     Design printed circuit boards.
     This is Eagle CAD's last 32-bit Linux release (7.7.0), emulated using Box86. Subsequent Eagle releases dropped 32-bit support.
@@ -175,14 +175,14 @@
     To run: Menu -> Programming -> Eagle
     To run in a terminal: eagle
 
-### ***[FreeCAD](https://github.com/Botspot/pi-apps/tree/master/apps/FreeCAD)*** ![This is an image](https://github.com/Botspot/pi-apps/tree/master/apps/FreeCAD/icon-24.png)
+### ***[FreeCAD](https://github.com/Botspot/pi-apps/tree/master/apps/FreeCAD)*** ![This is an image](https://github.com/Botspot/pi-apps/blob/master/apps/FreeCAD/icon-24.png)
 
     3D designer software. Unlike the repository's version of FreeCAD, this one actually works.
     Thanks to @ryanfortner, the FreeCAD app is now a deb, and installs in a few minutes instead of many hours!
     To run: Menu -> Graphics -> FreeCAD
     To run in a terminal: FreeCAD
 
-### ***[GIMP](https://github.com/Botspot/pi-apps/tree/master/apps/GIMP)*** ![This is an image](https://github.com/Botspot/pi-apps/tree/master/apps/GIMP/icon-24.png)
+### ***[GIMP](https://github.com/Botspot/pi-apps/tree/master/apps/GIMP)*** ![This is an image](https://github.com/Botspot/pi-apps/blob/master/apps/GIMP/icon-24.png)
 
     Create images and edit photographs
     
@@ -192,17 +192,17 @@
     To run: Menu -> Graphics -> GNU Image Manipulation Program
     To run in terminal: gimp
 
-### ***[Intellij IDEA](https://github.com/Botspot/pi-apps/tree/master/apps/Intellij%20IDEA)*** ![This is an image](https://github.com/Botspot/pi-apps/tree/master/apps/Intellij%20IDEA/icon-24.png)
+### ***[Intellij IDEA](https://github.com/Botspot/pi-apps/tree/master/apps/Intellij%20IDEA)*** ![This is an image](https://github.com/Botspot/pi-apps/blob/master/apps/Intellij%20IDEA/icon-24.png)
 
     IntelliJ IDEA is an IDE designed to maximize developer productivity.
     It does the routine and repetitive tasks for you by providing clever code completion, static code analysis, and refactorings, and lets you focus on the bright side of software development, making it not only productive but also an enjoyable experience.
 
-### ***[jGRASP IDE](https://github.com/Botspot/pi-apps/tree/master/apps/jGRASP%20IDE)*** ![This is an image](https://github.com/Botspot/pi-apps/tree/master/apps/jGRASP%20IDE/icon-24.png)
+### ***[jGRASP IDE](https://github.com/Botspot/pi-apps/tree/master/apps/jGRASP%20IDE)*** ![This is an image](https://github.com/Botspot/pi-apps/blob/master/apps/jGRASP%20IDE/icon-24.png)
 
     An IDE with visualizations for improving software comprehensibility.
     This IDE is used by many learning institutions and colleges for their classes.
 
-### ***[Kolourpaint](https://github.com/Botspot/pi-apps/tree/master/apps/Kolourpaint)*** ![This is an image](https://github.com/Botspot/pi-apps/tree/master/apps/Kolourpaint/icon-24.png)
+### ***[Kolourpaint](https://github.com/Botspot/pi-apps/tree/master/apps/Kolourpaint)*** ![This is an image](https://github.com/Botspot/pi-apps/blob/master/apps/Kolourpaint/icon-24.png)
 
     An easy-to-use paint program.
     KolourPaint is a simple painting program to quickly create raster images. It is useful as a touch-up tool and simple image editing tasks.
@@ -215,7 +215,7 @@
     To run: Menu -> Graphics -> Kolourpaint
     To run in terminal: kolourpaint
 
-### ***[Lego Digital Designer](https://github.com/Botspot/pi-apps/tree/master/apps/Lego%20Digital%20Designer)*** ![This is an image](https://github.com/Botspot/pi-apps/tree/master/apps/Lego%20Digital%20Designer/icon-24.png)
+### ***[Lego Digital Designer](https://github.com/Botspot/pi-apps/tree/master/apps/Lego%20Digital%20Designer)*** ![This is an image](https://github.com/Botspot/pi-apps/blob/master/apps/Lego%20Digital%20Designer/icon-24.png)
 
     Play with virtual Lego blocks and create your own plans!
     This is Lego's official (discontinued) brick design program. With it, you can build your own sets within the editor and paint the pieces any color you wish.
@@ -223,17 +223,17 @@
     
     This program runs extremely well on RPi. The only problem I (Botspot) could find was the sound effects don't work.
 
-### ***[LibreOffice](https://github.com/Botspot/pi-apps/tree/master/apps/LibreOffice)*** ![This is an image](https://github.com/Botspot/pi-apps/tree/master/apps/LibreOffice/icon-24.png)
+### ***[LibreOffice](https://github.com/Botspot/pi-apps/tree/master/apps/LibreOffice)*** ![This is an image](https://github.com/Botspot/pi-apps/blob/master/apps/LibreOffice/icon-24.png)
 
     Free office suite including a word editor, slideshow, spreadsheet, database, and image editor
     To run: Menu -> Office -> LibreOffice
     To run in terminal: libreoffice
 
-### ***[LibrePCB](https://github.com/Botspot/pi-apps/tree/master/apps/LibrePCB)*** ![This is an image](https://github.com/Botspot/pi-apps/tree/master/apps/LibrePCB/icon-24.png)
+### ***[LibrePCB](https://github.com/Botspot/pi-apps/tree/master/apps/LibrePCB)*** ![This is an image](https://github.com/Botspot/pi-apps/blob/master/apps/LibrePCB/icon-24.png)
 
     Develop printed circuit boards.
 
-### ***[LinuxCNC](https://github.com/Botspot/pi-apps/tree/master/apps/LinuxCNC)*** ![This is an image](https://github.com/Botspot/pi-apps/tree/master/apps/LinuxCNC/icon-24.png)
+### ***[LinuxCNC](https://github.com/Botspot/pi-apps/tree/master/apps/LinuxCNC)*** ![This is an image](https://github.com/Botspot/pi-apps/blob/master/apps/LinuxCNC/icon-24.png)
 
     LinuxCNC controls CNC machines. It can drive milling machines, lathes, 3D printers, laser cutters, plasma cutters, robot arms, hexapods, and more.
     
@@ -242,14 +242,14 @@
     
     LinuxCNC is software that runs on Linux, on most standard PCs, that can interpret G-code and run a CNC machine. It was originally developed on a milling machine, but support was added for lathes and many other types of machine. It can be used with mills, lathes, plasma cutters, routers, robots, and so on.
 
-### ***[Notepad ++](https://github.com/Botspot/pi-apps/tree/master/apps/Notepad%20++)*** ![This is an image](https://github.com/Botspot/pi-apps/tree/master/apps/Notepad%20++/icon-24.png)
+### ***[Notepad ++](https://github.com/Botspot/pi-apps/tree/master/apps/Notepad%20++)*** ![This is an image](https://github.com/Botspot/pi-apps/blob/master/apps/Notepad%20++/icon-24.png)
 
     Notepad++ is a free source code editor and Notepad replacement that supports several languages. 
     To Run:  Menu -> Accessories -> Notepad++
     
     This app runs with the help of box86 and wine.
 
-### ***[OpenSCAD](https://github.com/Botspot/pi-apps/tree/master/apps/OpenSCAD)*** ![This is an image](https://github.com/Botspot/pi-apps/tree/master/apps/OpenSCAD/icon-24.png)
+### ***[OpenSCAD](https://github.com/Botspot/pi-apps/tree/master/apps/OpenSCAD)*** ![This is an image](https://github.com/Botspot/pi-apps/blob/master/apps/OpenSCAD/icon-24.png)
 
     OpenSCAD is software for creating solid 3D CAD models.
     
@@ -268,7 +268,7 @@
     To run: Menu -> Graphics -> OpenSCAD
     To run in a terminal: OpenSCAD.AppImage
 
-### ***[Processing IDE](https://github.com/Botspot/pi-apps/tree/master/apps/Processing%20IDE)*** ![This is an image](https://github.com/Botspot/pi-apps/tree/master/apps/Processing%20IDE/icon-24.png)
+### ***[Processing IDE](https://github.com/Botspot/pi-apps/tree/master/apps/Processing%20IDE)*** ![This is an image](https://github.com/Botspot/pi-apps/blob/master/apps/Processing%20IDE/icon-24.png)
 
     Simple Java IDE
     Processing is an IDE + Programming Language used for Visual Arts.
@@ -277,11 +277,11 @@
     To run: Menu -> Programming -> Processing IDE
     To run in a terminal: ~/.local/share/processing-3.5.3/processing
 
-### ***[PrusaSlicer](https://github.com/Botspot/pi-apps/tree/master/apps/PrusaSlicer)*** ![This is an image](https://github.com/Botspot/pi-apps/tree/master/apps/PrusaSlicer/icon-24.png)
+### ***[PrusaSlicer](https://github.com/Botspot/pi-apps/tree/master/apps/PrusaSlicer)*** ![This is an image](https://github.com/Botspot/pi-apps/blob/master/apps/PrusaSlicer/icon-24.png)
 
     Takes a 3D model and slices it for use in a 3D printer.
 
-### ***[Pycharm CE](https://github.com/Botspot/pi-apps/tree/master/apps/Pycharm%20CE)*** ![This is an image](https://github.com/Botspot/pi-apps/tree/master/apps/Pycharm%20CE/icon-24.png)
+### ***[Pycharm CE](https://github.com/Botspot/pi-apps/tree/master/apps/Pycharm%20CE)*** ![This is an image](https://github.com/Botspot/pi-apps/blob/master/apps/Pycharm%20CE/icon-24.png)
 
     Python Community Edition IDE for Professional and Educational Developers.
     To run: Menu -> Programming -> Pycharm Community Edition
@@ -290,7 +290,7 @@
     You must configure the IDE to run each script ("py" file), or create a new environment.
     For Educational purposes, the "EDUtools" plugin can be installed. Go to the right corner from the Pycharm start up portal: Configurate > Plugins > Search for: EDUtools > Install it and restart the IDE. Then you will able to select "Learn and Teach" for courses.
 
-### ***[Remarkable](https://github.com/Botspot/pi-apps/tree/master/apps/Remarkable)*** ![This is an image](https://github.com/Botspot/pi-apps/tree/master/apps/Remarkable/icon-24.png)
+### ***[Remarkable](https://github.com/Botspot/pi-apps/tree/master/apps/Remarkable)*** ![This is an image](https://github.com/Botspot/pi-apps/blob/master/apps/Remarkable/icon-24.png)
 
     A fully featured Markdown editor for Linux.
     Remarkable has many features including:
@@ -303,14 +303,14 @@
     - Custom CSS Support
     - Keyboard Shortcuts
 
-### ***[Scratch 2](https://github.com/Botspot/pi-apps/tree/master/apps/Scratch%202)*** ![This is an image](https://github.com/Botspot/pi-apps/tree/master/apps/Scratch%202/icon-24.png)
+### ***[Scratch 2](https://github.com/Botspot/pi-apps/tree/master/apps/Scratch%202)*** ![This is an image](https://github.com/Botspot/pi-apps/blob/master/apps/Scratch%202/icon-24.png)
 
     Scratch 2 was removed from RPiOS in January. Install it back with this app!
     Scratch 2 is significantly faster than Scratch 3. It uses far less CPU, and generally will run better than Scratch 3 on older Pies.
     To run: Menu -> Programming -> Scratch 2.
     To run in a terminal: scratch2
 
-### ***[Scratch 3](https://github.com/Botspot/pi-apps/tree/master/apps/Scratch%203)*** ![This is an image](https://github.com/Botspot/pi-apps/tree/master/apps/Scratch%203/icon-24.png)
+### ***[Scratch 3](https://github.com/Botspot/pi-apps/tree/master/apps/Scratch%203)*** ![This is an image](https://github.com/Botspot/pi-apps/blob/master/apps/Scratch%203/icon-24.png)
 
     Enjoy learning computer programming with drag-n-drop blocks!
     This is Raspberry Pi's official electron build of Scratch 3 and it runs offline.
@@ -318,13 +318,13 @@
     To run in a terminal: /usr/lib/scratch3/scratch-desktop
     Note: Consider trying Turbowarp or Scratch 2 - both run faster than this version.
 
-### ***[Shotwell](https://github.com/Botspot/pi-apps/tree/master/apps/Shotwell)*** ![This is an image](https://github.com/Botspot/pi-apps/tree/master/apps/Shotwell/icon-24.png)
+### ***[Shotwell](https://github.com/Botspot/pi-apps/tree/master/apps/Shotwell)*** ![This is an image](https://github.com/Botspot/pi-apps/blob/master/apps/Shotwell/icon-24.png)
 
     Organize, edit, and publish your photos.
     To run: Menu -> Graphics -> Shotwell
     To run in terminal: shotwell
 
-### ***[StackEdit](https://github.com/Botspot/pi-apps/tree/master/apps/StackEdit)*** ![This is an image](https://github.com/Botspot/pi-apps/tree/master/apps/StackEdit/icon-24.png)
+### ***[StackEdit](https://github.com/Botspot/pi-apps/tree/master/apps/StackEdit)*** ![This is an image](https://github.com/Botspot/pi-apps/blob/master/apps/StackEdit/icon-24.png)
 
     Full-featured, open-source Markdown editor.
     StackEdit uses the same markdown library as Stack Overflow and is fully compatible with Github README.md files as well.
@@ -332,7 +332,7 @@
     To run: Menu -> Programming -> StackEdit
     To run in a terminal: ~/stackedit/StackEdit
 
-### ***[Sublime Text](https://github.com/Botspot/pi-apps/tree/master/apps/Sublime%20Text)*** ![This is an image](https://github.com/Botspot/pi-apps/tree/master/apps/Sublime%20Text/icon-24.png)
+### ***[Sublime Text](https://github.com/Botspot/pi-apps/tree/master/apps/Sublime%20Text)*** ![This is an image](https://github.com/Botspot/pi-apps/blob/master/apps/Sublime%20Text/icon-24.png)
 
     Cross-platform source code editor with a Python application programming interface.
     It natively supports many programming languages and markup languages. Additional features can be added with plugins.
@@ -341,14 +341,14 @@
     
     This runs Sublime Text v2 with the Box86 emulator.
 
-### ***[Turbowarp](https://github.com/Botspot/pi-apps/tree/master/apps/Turbowarp)*** ![This is an image](https://github.com/Botspot/pi-apps/tree/master/apps/Turbowarp/icon-24.png)
+### ***[Turbowarp](https://github.com/Botspot/pi-apps/tree/master/apps/Turbowarp)*** ![This is an image](https://github.com/Botspot/pi-apps/blob/master/apps/Turbowarp/icon-24.png)
 
     Scratch 3 Desktop, but runs much faster. Also known as 'TurboWarp'
     TurboWarp is a Scratch mod that compiles projects to JavaScript to make them run really fast. Also has dark mode, addons, and more. It even works when you're offline, just like the original Scratch Desktop.
     
     To run: Menu -> Programming -> TurboWarp
 
-### ***[Visual Studio Code](https://github.com/Botspot/pi-apps/tree/master/apps/Visual%20Studio%20Code)*** ![This is an image](https://github.com/Botspot/pi-apps/tree/master/apps/Visual%20Studio%20Code/icon-24.png)
+### ***[Visual Studio Code](https://github.com/Botspot/pi-apps/tree/master/apps/Visual%20Studio%20Code)*** ![This is an image](https://github.com/Botspot/pi-apps/blob/master/apps/Visual%20Studio%20Code/icon-24.png)
 
     Visual Studio Code is a free source-code editor made by Microsoft.
     Features include support for debugging, syntax highlighting, intelligent code completion, snippets, code refactoring, and embedded Git
@@ -356,32 +356,32 @@
     Note: If you are using Raspberry Pi OS, you don't need to install this app. Just run "sudo apt install code" in the terminal. Pi-Apps will still continue to ship VSCode so that non-PiOS users can still have access to it.
     
 
-### ***[VSCodium](https://github.com/Botspot/pi-apps/tree/master/apps/VSCodium)*** ![This is an image](https://github.com/Botspot/pi-apps/tree/master/apps/VSCodium/icon-24.png)
+### ***[VSCodium](https://github.com/Botspot/pi-apps/tree/master/apps/VSCodium)*** ![This is an image](https://github.com/Botspot/pi-apps/blob/master/apps/VSCodium/icon-24.png)
 
     Visual Studio Code builds without the telemetry and tracking.
     Microsoft's vscode source code is open source (MIT-licensed), but the product available for download (Visual Studio Code) is licensed under this not-FLOSS license and contains telemetry/tracking.
 
-### ***[WPS Office](https://github.com/Botspot/pi-apps/tree/master/apps/WPS%20Office)*** ![This is an image](https://github.com/Botspot/pi-apps/tree/master/apps/WPS%20Office/icon-24.png)
+### ***[WPS Office](https://github.com/Botspot/pi-apps/tree/master/apps/WPS%20Office)*** ![This is an image](https://github.com/Botspot/pi-apps/blob/master/apps/WPS%20Office/icon-24.png)
 
     This is the Chinese version of Microsoft Office.
     It is not open source, but works well on PiOS 64, and looks much more polished than Libreoffice or Openoffice.
 # Games
 
-### ***[Amiberry](https://github.com/Botspot/pi-apps/tree/master/apps/Amiberry)*** ![This is an image](https://github.com/Botspot/pi-apps/tree/master/apps/Amiberry/icon-24.png)
+### ***[Amiberry](https://github.com/Botspot/pi-apps/tree/master/apps/Amiberry)*** ![This is an image](https://github.com/Botspot/pi-apps/blob/master/apps/Amiberry/icon-24.png)
 
     Amiberry is a well-optimized, high-performance emulator for running Amiga games on low-power ARM boards like Raspberry Pi.
     
     Run it via the main Menu > Games > Amiberry.
 
-### ***[AstroMenace](https://github.com/Botspot/pi-apps/tree/master/apps/AstroMenace)*** ![This is an image](https://github.com/Botspot/pi-apps/tree/master/apps/AstroMenace/icon-24.png)
+### ***[AstroMenace](https://github.com/Botspot/pi-apps/tree/master/apps/AstroMenace)*** ![This is an image](https://github.com/Botspot/pi-apps/blob/master/apps/AstroMenace/icon-24.png)
 
     Immerse into a decisive battle against tons of cunning foes, face the terrifying bosses and protect your homeland throughout 15 diverse levels of the game. The hardcore gameplay of AstroMenace, packed with pure non-stop action, will become a full scale test for your basic instinct of survival.
 
-### ***[BlockBench](https://github.com/Botspot/pi-apps/tree/master/apps/BlockBench)*** ![This is an image](https://github.com/Botspot/pi-apps/tree/master/apps/BlockBench/icon-24.png)
+### ***[BlockBench](https://github.com/Botspot/pi-apps/tree/master/apps/BlockBench)*** ![This is an image](https://github.com/Botspot/pi-apps/blob/master/apps/BlockBench/icon-24.png)
 
     Blockbench is a free, modern model editor for low-poly and boxy models with pixel art textures. Models can be exported into standardized formats, to be shared, rendered, 3D-printed, or used in game engines. There are also multiple dedicated formats for Minecraft Java and Bedrock Edition with format-specific features.
 
-### ***[Chiaki](https://github.com/Botspot/pi-apps/tree/master/apps/Chiaki)*** ![This is an image](https://github.com/Botspot/pi-apps/tree/master/apps/Chiaki/icon-24.png)
+### ***[Chiaki](https://github.com/Botspot/pi-apps/tree/master/apps/Chiaki)*** ![This is an image](https://github.com/Botspot/pi-apps/blob/master/apps/Chiaki/icon-24.png)
 
     Chiaki is a free and open source software client which enables PlayStation 4/5 remote play on the Raspberry Pi.
     
@@ -403,7 +403,7 @@
     
     You can now double-click your console in Chiaki's main window to start remote play!
 
-### ***[Descent 1](https://github.com/Botspot/pi-apps/tree/master/apps/Descent%201)*** ![This is an image](https://github.com/Botspot/pi-apps/tree/master/apps/Descent%201/icon-24.png)
+### ***[Descent 1](https://github.com/Botspot/pi-apps/tree/master/apps/Descent%201)*** ![This is an image](https://github.com/Botspot/pi-apps/blob/master/apps/Descent%201/icon-24.png)
 
     D1X-Rebirth - source port of Descent: First Strike from 1995
     This package installs the shareware version, if you own the full game you can copy the game data to ~/.d1x-rebirth directory (replacing existing files).
@@ -411,7 +411,7 @@
     To run in a terminal: ~/.d1x-rebirth/d1x-rebirth-rpi -hogdir ~/.d1x-rebirth
     To exit: select "Quit" in the game's main menu.
 
-### ***[Descent 2](https://github.com/Botspot/pi-apps/tree/master/apps/Descent%202)*** ![This is an image](https://github.com/Botspot/pi-apps/tree/master/apps/Descent%202/icon-24.png)
+### ***[Descent 2](https://github.com/Botspot/pi-apps/tree/master/apps/Descent%202)*** ![This is an image](https://github.com/Botspot/pi-apps/blob/master/apps/Descent%202/icon-24.png)
 
     D2X-Rebirth - source port of Descent 2: Counterstrike from 1996
     This package installs the shareware version, if you own the full game you can copy the game data to ~/.d2x-rebirth directory (replacing existing files).
@@ -419,13 +419,13 @@
     To run in a terminal: ~/.d1x-rebirth/d1x-rebirth-rpi -hogdir ~/.d1x-rebirth
     To exit: select "Quit" in the game's main menu.
 
-### ***[Doom 3](https://github.com/Botspot/pi-apps/tree/master/apps/Doom%203)*** ![This is an image](https://github.com/Botspot/pi-apps/tree/master/apps/Doom%203/icon-24.png)
+### ***[Doom 3](https://github.com/Botspot/pi-apps/tree/master/apps/Doom%203)*** ![This is an image](https://github.com/Botspot/pi-apps/blob/master/apps/Doom%203/icon-24.png)
 
     Doom 3 is a 2004 horror first-person shooter video game developed by id Software and published by Activision.
     In this game a massive demonic invasion has overwhelmed the Union Aerospace Corporation's (UAC) Mars Research Facility, leaving only chaos and horror in its wake.
     As one of only a few survivors, you must fight your way to hell and back against a horde of evil monsters.
 
-### ***[Godot](https://github.com/Botspot/pi-apps/tree/master/apps/Godot)*** ![This is an image](https://github.com/Botspot/pi-apps/tree/master/apps/Godot/icon-24.png)
+### ***[Godot](https://github.com/Botspot/pi-apps/tree/master/apps/Godot)*** ![This is an image](https://github.com/Botspot/pi-apps/blob/master/apps/Godot/icon-24.png)
 
     Open Source Game Engine that's run fine on Rpi (for 2d games).
     For the export instructions for Rpi go to the website.
@@ -434,14 +434,14 @@
     To run: Menu -> Programming -> Godot
     To run in a terminal: ~/Godot/godot_3.4-stable_rpi4_editor_lto.bin
 
-### ***[Heroes 2](https://github.com/Botspot/pi-apps/tree/master/apps/Heroes%202)*** ![This is an image](https://github.com/Botspot/pi-apps/tree/master/apps/Heroes%202/icon-24.png)
+### ***[Heroes 2](https://github.com/Botspot/pi-apps/tree/master/apps/Heroes%202)*** ![This is an image](https://github.com/Botspot/pi-apps/blob/master/apps/Heroes%202/icon-24.png)
 
     Free implementation of Heroes of Might and Magic II game engine.
     This package installs the shareware version, if you own the full game you can copy the game data to ~/.fheroes2 directory (replacing existing files).
     To run: Menu -> Games -> Free Heroes 2
     To run in a terminal: ~/.fheroes2/fheroes2-rpi
 
-### ***[Minecraft Bedrock](https://github.com/Botspot/pi-apps/tree/master/apps/Minecraft%20Bedrock)*** ![This is an image](https://github.com/Botspot/pi-apps/tree/master/apps/Minecraft%20Bedrock/icon-24.png)
+### ***[Minecraft Bedrock](https://github.com/Botspot/pi-apps/tree/master/apps/Minecraft%20Bedrock)*** ![This is an image](https://github.com/Botspot/pi-apps/blob/master/apps/Minecraft%20Bedrock/icon-24.png)
 
     Unoffical launcher for Minecraft Bedrock edition
     NOTE: For better performance and smooth FPS, we recommend an older Bedrock version like 1.16.40 as it doesn't contain renderdragon or RTX code.
@@ -452,7 +452,7 @@
      ∙ FPS Counter mod
      ∙ And much more!
 
-### ***[Minecraft Java](https://github.com/Botspot/pi-apps/tree/master/apps/Minecraft%20Java)*** ![This is an image](https://github.com/Botspot/pi-apps/tree/master/apps/Minecraft%20Java/icon-24.png)
+### ***[Minecraft Java](https://github.com/Botspot/pi-apps/tree/master/apps/Minecraft%20Java)*** ![This is an image](https://github.com/Botspot/pi-apps/blob/master/apps/Minecraft%20Java/icon-24.png)
 
     Minecraft Java - now supports Microsoft accounts and Optifine!
     
@@ -471,7 +471,7 @@
     - This fork of Lunar for ARM includes Optifine, automatically switches lwjgl libraries (for playing older versions), and includes other optimizations by default.
     - It's easy to install in a self contained AppImage.
 
-### ***[Minecraft Java MultiMC5](https://github.com/Botspot/pi-apps/tree/master/apps/Minecraft%20Java%20MultiMC5)*** ![This is an image](https://github.com/Botspot/pi-apps/tree/master/apps/Minecraft%20Java%20MultiMC5/icon-24.png)
+### ***[Minecraft Java MultiMC5](https://github.com/Botspot/pi-apps/tree/master/apps/Minecraft%20Java%20MultiMC5)*** ![This is an image](https://github.com/Botspot/pi-apps/blob/master/apps/Minecraft%20Java%20MultiMC5/icon-24.png)
 
     NOTE: For best performance, we recommend a version like 1.12.2 + Optifine or the latest Minecraft with Optifabric or Sodium/Lithium/Phosphor Fabric Mods.
     
@@ -494,7 +494,7 @@
     Note: MultiMC5 does not give support for custom builds
     
     If you have found a bug and it is re-producible on official MultiMC5 builds, then it can be submitted at https://github.com/MultiMC/MultiMC5/issues. Otherwise, bugs should be submitted to https://github.com/Botspot/pi-apps/issues
-### ***[Minecraft Pi (Modded)](https://github.com/Botspot/pi-apps/tree/master/apps/Minecraft%20Pi%20(Modded))*** ![This is an image](https://github.com/Botspot/pi-apps/tree/master/apps/Minecraft%20Pi%20(Modded)/icon-24.png)
+### ***[Minecraft Pi (Modded)](https://github.com/Botspot/pi-apps/tree/master/apps/Minecraft%20Pi%20(Modded))*** ![This is an image](https://github.com/Botspot/pi-apps/blob/master/apps/Minecraft%20Pi%20(Modded)/icon-24.png)
 
     A modded version of Minecraft: Pi Edition with things like survival mode, multiplayer support, and more!
     
@@ -513,18 +513,18 @@
     To make a crafting table, press "E" and then go to the Craft menu in the upper left-hand corner. Click on what you want to craft, then click the big button with all of the stuff needed to craft the item to craft it.
     Mouse scroll doesn't exist, you need to use your mouse to drag stuff like the crafting menu.
 
-### ***[PPSSPP (PSP emulator)](https://github.com/Botspot/pi-apps/tree/master/apps/PPSSPP%20(PSP%20emulator))*** ![This is an image](https://github.com/Botspot/pi-apps/tree/master/apps/PPSSPP%20(PSP%20emulator)/icon-24.png)
+### ***[PPSSPP (PSP emulator)](https://github.com/Botspot/pi-apps/tree/master/apps/PPSSPP%20(PSP%20emulator))*** ![This is an image](https://github.com/Botspot/pi-apps/blob/master/apps/PPSSPP%20(PSP%20emulator)/icon-24.png)
 
     A PSP emulator that can run PSP games in full HD and can upscale textures also.
     
     How to run: Menu > Games > PPSSPP
 
-### ***[Steam](https://github.com/Botspot/pi-apps/tree/master/apps/Steam)*** ![This is an image](https://github.com/Botspot/pi-apps/tree/master/apps/Steam/icon-24.png)
+### ***[Steam](https://github.com/Botspot/pi-apps/tree/master/apps/Steam)*** ![This is an image](https://github.com/Botspot/pi-apps/blob/master/apps/Steam/icon-24.png)
 
     This emulates the x86_32bit Linux version of Steam using Box86.
     To run: Menu -> Games -> Steam
 
-### ***[Stunt Rally](https://github.com/Botspot/pi-apps/tree/master/apps/Stunt%20Rally)*** ![This is an image](https://github.com/Botspot/pi-apps/tree/master/apps/Stunt%20Rally/icon-24.png)
+### ***[Stunt Rally](https://github.com/Botspot/pi-apps/tree/master/apps/Stunt%20Rally)*** ![This is an image](https://github.com/Botspot/pi-apps/blob/master/apps/Stunt%20Rally/icon-24.png)
 
     Racing game with rally style driving, mostly on gravel.
     WARNING: at least 2GB of free disk space is needed!
@@ -548,7 +548,7 @@
     
 # Internet
 
-### ***[Angry IP scanner](https://github.com/Botspot/pi-apps/tree/master/apps/Angry%20IP%20scanner)*** ![This is an image](https://github.com/Botspot/pi-apps/tree/master/apps/Angry%20IP%20scanner/icon-24.png)
+### ***[Angry IP scanner](https://github.com/Botspot/pi-apps/tree/master/apps/Angry%20IP%20scanner)*** ![This is an image](https://github.com/Botspot/pi-apps/blob/master/apps/Angry%20IP%20scanner/icon-24.png)
 
     Scans local networks as well as Internet
     IP Range, Random or file in any format.
@@ -557,7 +557,7 @@
     Provides command-line interface,
     Free and open-source.
 
-### ***[AnyDesk](https://github.com/Botspot/pi-apps/tree/master/apps/AnyDesk)*** ![This is an image](https://github.com/Botspot/pi-apps/tree/master/apps/AnyDesk/icon-24.png)
+### ***[AnyDesk](https://github.com/Botspot/pi-apps/tree/master/apps/AnyDesk)*** ![This is an image](https://github.com/Botspot/pi-apps/blob/master/apps/AnyDesk/icon-24.png)
 
     AnyDesk is the ultimate remote desktop solution for editing and maintaining a desktop or server from a remote location using Linux on Raspberry Pi.
     Enjoy smooth and seamless remote operation of external computer systems.
@@ -565,7 +565,7 @@
     AnyDesk is free for private use and offers flexible license models for organizations.
     HOW TO RUN: JUST CLICK AND RUN.
 
-### ***[Caprine](https://github.com/Botspot/pi-apps/tree/master/apps/Caprine)*** ![This is an image](https://github.com/Botspot/pi-apps/tree/master/apps/Caprine/icon-24.png)
+### ***[Caprine](https://github.com/Botspot/pi-apps/tree/master/apps/Caprine)*** ![This is an image](https://github.com/Botspot/pi-apps/blob/master/apps/Caprine/icon-24.png)
 
     Caprine is an unofficial and privacy focused Facebook Messenger app with many useful features. 
     Built with Electron, Caprine features a Dark mode, keyboard shortcuts, ability to toggle last seen/typing indicators, work chat support, code blocks, custom text size, and an interface that adapts to resizing windows.
@@ -574,7 +574,7 @@
     
     
 
-### ***[CloudBuddy](https://github.com/Botspot/pi-apps/tree/master/apps/CloudBuddy)*** ![This is an image](https://github.com/Botspot/pi-apps/tree/master/apps/CloudBuddy/icon-24.png)
+### ***[CloudBuddy](https://github.com/Botspot/pi-apps/tree/master/apps/CloudBuddy)*** ![This is an image](https://github.com/Botspot/pi-apps/blob/master/apps/CloudBuddy/icon-24.png)
 
     CloudBuddy is the ultimate wizard for cloud storage. Google Drive, Onedrive, Dropbox, and many more.
     Botspot made this gui frontend for the popular rclone tool to connect to your cloud drives, download from them, upload to them, mount them to your file manager, and more. In addition, CloudBuddy features an interactive file browser to easily generate shareable links and to perform various server-side operations.
@@ -582,14 +582,14 @@
     To run: Menu -> Internet -> CloudBuddy
     To run in terminal: ~/cloudbuddy/main.sh
 
-### ***[Deskreen](https://github.com/Botspot/pi-apps/tree/master/apps/Deskreen)*** ![This is an image](https://github.com/Botspot/pi-apps/tree/master/apps/Deskreen/icon-24.png)
+### ***[Deskreen](https://github.com/Botspot/pi-apps/tree/master/apps/Deskreen)*** ![This is an image](https://github.com/Botspot/pi-apps/blob/master/apps/Deskreen/icon-24.png)
 
     Share your desktop to your browser, and turn any device into a second screen!
     
     How to run: Menu -> Programming -> Deskreen
     or run from your Terminal: deskreen
 
-### ***[Discord](https://github.com/Botspot/pi-apps/tree/master/apps/Discord)*** ![This is an image](https://github.com/Botspot/pi-apps/tree/master/apps/Discord/icon-24.png)
+### ***[Discord](https://github.com/Botspot/pi-apps/tree/master/apps/Discord)*** ![This is an image](https://github.com/Botspot/pi-apps/blob/master/apps/Discord/icon-24.png)
 
     Fast Discord client for ARM that mimics the official Discord client.
     To run: Menu -> Internet -> WebCord.
@@ -597,14 +597,14 @@
     The app runs independent to chromium and can be hidden to the system tray unlike other solutions out there.
     Made by SpacingBat3 on Github with care :)
 
-### ***[Email Checker](https://github.com/Botspot/pi-apps/tree/master/apps/Email%20Checker)*** ![This is an image](https://github.com/Botspot/pi-apps/tree/master/apps/Email%20Checker/icon-24.png)
+### ***[Email Checker](https://github.com/Botspot/pi-apps/tree/master/apps/Email%20Checker)*** ![This is an image](https://github.com/Botspot/pi-apps/blob/master/apps/Email%20Checker/icon-24.png)
 
     Continuously checks for new emails and display a notification if there are any.
     When you click install, a window will appear for you to enter the email account's information and the time interval to check.
     If you want to change the settings later, just click the Install button again.
     Originally adapted from: https://learn.adafruit.com/raspberry-pi-e-mail-notifier-using-leds/python-script
 
-### ***[Filezilla](https://github.com/Botspot/pi-apps/tree/master/apps/Filezilla)*** ![This is an image](https://github.com/Botspot/pi-apps/tree/master/apps/Filezilla/icon-24.png)
+### ***[Filezilla](https://github.com/Botspot/pi-apps/tree/master/apps/Filezilla)*** ![This is an image](https://github.com/Botspot/pi-apps/blob/master/apps/Filezilla/icon-24.png)
 
     Download and upload files via FTP, FTPS, and HTTP
     This all allows you to connect to file-sharing servers on your home network or on the world wide web.
@@ -612,7 +612,7 @@
     To run in terminal: filezilla
     Note: For more cloud-storage, see the CloudBuddy app.
 
-### ***[Lokinet](https://github.com/Botspot/pi-apps/tree/master/apps/Lokinet)*** ![This is an image](https://github.com/Botspot/pi-apps/tree/master/apps/Lokinet/icon-24.png)
+### ***[Lokinet](https://github.com/Botspot/pi-apps/tree/master/apps/Lokinet)*** ![This is an image](https://github.com/Botspot/pi-apps/blob/master/apps/Lokinet/icon-24.png)
 
     Lokinet is a privacy focused network anyone can access using the latest in decentralized onion routing technology.
     
@@ -624,7 +624,7 @@
     
     Currently the Oxen Privacy Tech Foundation offers free Lokinet exit node access at address "exit.loki". A wiki for Lokinet is located at https://wiki.oxen.io/wiki/Main_Page
 
-### ***[Microsoft Teams](https://github.com/Botspot/pi-apps/tree/master/apps/Microsoft%20Teams)*** ![This is an image](https://github.com/Botspot/pi-apps/tree/master/apps/Microsoft%20Teams/icon-24.png)
+### ***[Microsoft Teams](https://github.com/Botspot/pi-apps/tree/master/apps/Microsoft%20Teams)*** ![This is an image](https://github.com/Botspot/pi-apps/blob/master/apps/Microsoft%20Teams/icon-24.png)
 
     Microsoft Teams is a proprietary business communication platform developed by Microsoft, as part of the Microsoft 365 family of products. 
     Teams primarily competes with the similar service Slack, offering workspace chat and videoconferencing, file storage, and application integration. 
@@ -633,13 +633,13 @@
     
     Build with nativefier. 
 
-### ***[Persepolis Download Manager](https://github.com/Botspot/pi-apps/tree/master/apps/Persepolis%20Download%20Manager)*** ![This is an image](https://github.com/Botspot/pi-apps/tree/master/apps/Persepolis%20Download%20Manager/icon-24.png)
+### ***[Persepolis Download Manager](https://github.com/Botspot/pi-apps/tree/master/apps/Persepolis%20Download%20Manager)*** ![This is an image](https://github.com/Botspot/pi-apps/blob/master/apps/Persepolis%20Download%20Manager/icon-24.png)
 
     Persepolis is a Download Manager and a GUI For aria2. 
     
     It's written in Python. Persepolis is a Sample of Free and open source software. It's developed For GNU/Linux Distributions, BSDs, macOS and Microsoft Windows. 
 
-### ***[SpeedTest-CLI](https://github.com/Botspot/pi-apps/tree/master/apps/SpeedTest-CLI)*** ![This is an image](https://github.com/Botspot/pi-apps/tree/master/apps/SpeedTest-CLI/icon-24.png)
+### ***[SpeedTest-CLI](https://github.com/Botspot/pi-apps/tree/master/apps/SpeedTest-CLI)*** ![This is an image](https://github.com/Botspot/pi-apps/blob/master/apps/SpeedTest-CLI/icon-24.png)
 
     Test your internet speed from a terminal!
     Are you familiar with speedtest.net? This tool is created by the same team.
@@ -648,21 +648,21 @@
     To run: Menu -> Internet -> Run Speedtest
     To run in a terminal: speedtest
 
-### ***[TeamViewer Host](https://github.com/Botspot/pi-apps/tree/master/apps/TeamViewer%20Host)*** ![This is an image](https://github.com/Botspot/pi-apps/tree/master/apps/TeamViewer%20Host/icon-24.png)
+### ***[TeamViewer Host](https://github.com/Botspot/pi-apps/tree/master/apps/TeamViewer%20Host)*** ![This is an image](https://github.com/Botspot/pi-apps/blob/master/apps/TeamViewer%20Host/icon-24.png)
 
     Remote desktop server software.
     To run: Menu -> Internet -> TeamViewer Host
     To run in terminal: teamviewer
     If you get an error running it from command line follow the instructions it gives you. They're very simple to follow.
 
-### ***[Telegram](https://github.com/Botspot/pi-apps/tree/master/apps/Telegram)*** ![This is an image](https://github.com/Botspot/pi-apps/tree/master/apps/Telegram/icon-24.png)
+### ***[Telegram](https://github.com/Botspot/pi-apps/tree/master/apps/Telegram)*** ![This is an image](https://github.com/Botspot/pi-apps/blob/master/apps/Telegram/icon-24.png)
 
     Telegram is a free and open source, cross-platform, cloud-based instant messaging software. This service also provides end-to-end encrypted video calling, VoIP, file sharing and several other features. 
     
     To run: Menu -> Internet -> Telegram Desktop
     To run from terminal: telegram-desktop
 
-### ***[Web Apps](https://github.com/Botspot/pi-apps/tree/master/apps/Web%20Apps)*** ![This is an image](https://github.com/Botspot/pi-apps/tree/master/apps/Web%20Apps/icon-24.png)
+### ***[Web Apps](https://github.com/Botspot/pi-apps/tree/master/apps/Web%20Apps)*** ![This is an image](https://github.com/Botspot/pi-apps/blob/master/apps/Web%20Apps/icon-24.png)
 
     Run websites as if they were apps.
     This is Linux Mint's official Web Apps program. Using it, you can run any website as a standalone app.
@@ -672,7 +672,7 @@
     To run: Menu -> Internet -> Web Apps
     To run in a terminal: webapp-manager
 
-### ***[Wechat](https://github.com/Botspot/pi-apps/tree/master/apps/Wechat)*** ![This is an image](https://github.com/Botspot/pi-apps/tree/master/apps/Wechat/icon-24.png)
+### ***[Wechat](https://github.com/Botspot/pi-apps/tree/master/apps/Wechat)*** ![This is an image](https://github.com/Botspot/pi-apps/blob/master/apps/Wechat/icon-24.png)
 
     WeChat is a Chinese multi-purpose messaging and social media app.
     
@@ -681,7 +681,7 @@
     - Smooth performance
     - Everything from gifs to emojis to images all work
 
-### ***[WhatsApp](https://github.com/Botspot/pi-apps/tree/master/apps/WhatsApp)*** ![This is an image](https://github.com/Botspot/pi-apps/tree/master/apps/WhatsApp/icon-24.png)
+### ***[WhatsApp](https://github.com/Botspot/pi-apps/tree/master/apps/WhatsApp)*** ![This is an image](https://github.com/Botspot/pi-apps/blob/master/apps/WhatsApp/icon-24.png)
 
     Nativefier Whatsapp Web webapp
     
@@ -690,7 +690,7 @@
     
     To run:
     menu>internet>Whatsapp Web
-### ***[Xtreme Download Manager](https://github.com/Botspot/pi-apps/tree/master/apps/Xtreme%20Download%20Manager)*** ![This is an image](https://github.com/Botspot/pi-apps/tree/master/apps/Xtreme%20Download%20Manager/icon-24.png)
+### ***[Xtreme Download Manager](https://github.com/Botspot/pi-apps/tree/master/apps/Xtreme%20Download%20Manager)*** ![This is an image](https://github.com/Botspot/pi-apps/blob/master/apps/Xtreme%20Download%20Manager/icon-24.png)
 
     Xtreme Download Manager is a powerful tool to increase download speed up-to 500%, save and convert streaming videos from thousands of websites, resume broken/dead downloads and schedule downloads.
     
@@ -700,14 +700,14 @@
     
     Support for HTTP, HTTPS, FTP, DASH, HLS, HDS protocols, firewalls, proxy servers, PAC scripts, file redirects, cookies, authorization, download queue, scheduler and many more feature makes XDM a very useful tool
 
-### ***[Zoom](https://github.com/Botspot/pi-apps/tree/master/apps/Zoom)*** ![This is an image](https://github.com/Botspot/pi-apps/tree/master/apps/Zoom/icon-24.png)
+### ***[Zoom](https://github.com/Botspot/pi-apps/tree/master/apps/Zoom)*** ![This is an image](https://github.com/Botspot/pi-apps/blob/master/apps/Zoom/icon-24.png)
 
     Zoom video calls on the Raspberry Pi.
     This is the full desktop app, so you can do virtual backgrounds and Gallery View!
     This works by running the 32-bit x86 Zoom Linux app inside the box86 emulator.
     Performance is good enough on the Pi4. Turning off HD video in Zoom's settings is recommended.
 
-### ***[Zoom PWA](https://github.com/Botspot/pi-apps/tree/master/apps/Zoom%20PWA)*** ![This is an image](https://github.com/Botspot/pi-apps/tree/master/apps/Zoom%20PWA/icon-24.png)
+### ***[Zoom PWA](https://github.com/Botspot/pi-apps/tree/master/apps/Zoom%20PWA)*** ![This is an image](https://github.com/Botspot/pi-apps/blob/master/apps/Zoom%20PWA/icon-24.png)
 
     Web-app for Zoom
     This is basically a web browser running Zoom's new Progressive Web App. Performance is better in some ways and worse in others.
@@ -720,7 +720,7 @@
     To run in a terminal: cat ~/.local/share/applications/chrome-gbmplfifepjenigdepeahbecfkcalfhg-Zoom-PWA.desktop | grep Exec | sed 's/Exec=//g' | bash
 # Internet/Browsers
 
-### ***[Browsh](https://github.com/Botspot/pi-apps/tree/master/apps/Browsh)*** ![This is an image](https://github.com/Botspot/pi-apps/tree/master/apps/Browsh/icon-24.png)
+### ***[Browsh](https://github.com/Botspot/pi-apps/tree/master/apps/Browsh)*** ![This is an image](https://github.com/Botspot/pi-apps/blob/master/apps/Browsh/icon-24.png)
 
     The modern text-based terminal browser.
     Browsh is a modern text-based browser for the terminal. It renders anything that a modern browser can; HTML5, CSS3, JS, video and even WebGL. Its main purpose is to be run on a remote server and accessed via SSH/Mosh or the in-browser HTML service in order to significantly reduce bandwidth and thus both increase browsing speeds and decrease bandwidth costs.
@@ -730,7 +730,7 @@
     
     NOTE: This will also install firefox-esr
 
-### ***[Downgrade Chromium](https://github.com/Botspot/pi-apps/tree/master/apps/Downgrade%20Chromium)*** ![This is an image](https://github.com/Botspot/pi-apps/tree/master/apps/Downgrade%20Chromium/icon-24.png)
+### ***[Downgrade Chromium](https://github.com/Botspot/pi-apps/tree/master/apps/Downgrade%20Chromium)*** ![This is an image](https://github.com/Botspot/pi-apps/blob/master/apps/Downgrade%20Chromium/icon-24.png)
 
     Change Chromium versions easily.
     Chromium 65, 72, 74, 78, 84, 86, 88, 92, and 95.
@@ -739,7 +739,7 @@
     
     All deb files are downloaded from https://archive.raspberrypi.org/debian/pool/main/c/chromium-browser
 
-### ***[Falkon](https://github.com/Botspot/pi-apps/tree/master/apps/Falkon)*** ![This is an image](https://github.com/Botspot/pi-apps/tree/master/apps/Falkon/icon-24.png)
+### ***[Falkon](https://github.com/Botspot/pi-apps/tree/master/apps/Falkon)*** ![This is an image](https://github.com/Botspot/pi-apps/blob/master/apps/Falkon/icon-24.png)
 
     Falkon is a KDE web browser using QtWebEngine rendering engine, previously known as QupZilla.
     
@@ -749,7 +749,7 @@
     
     To run: Menu -> Internet -> Falkon
 
-### ***[Firefox Rapid Release](https://github.com/Botspot/pi-apps/tree/master/apps/Firefox%20Rapid%20Release)*** ![This is an image](https://github.com/Botspot/pi-apps/tree/master/apps/Firefox%20Rapid%20Release/icon-24.png)
+### ***[Firefox Rapid Release](https://github.com/Botspot/pi-apps/tree/master/apps/Firefox%20Rapid%20Release)*** ![This is an image](https://github.com/Botspot/pi-apps/blob/master/apps/Firefox%20Rapid%20Release/icon-24.png)
 
     Latest stable Mozilla Firefox version available. (Downloaded from Ubuntu Repo)
     Mozilla Firefox, is a free and open-source web browser developed by the Mozilla Foundation.
@@ -757,14 +757,14 @@
     To run: Menu -> Internet -> Firefox Web Browser
     To run in terminal: firefox
 
-### ***[Min](https://github.com/Botspot/pi-apps/tree/master/apps/Min)*** ![This is an image](https://github.com/Botspot/pi-apps/tree/master/apps/Min/icon-24.png)
+### ***[Min](https://github.com/Botspot/pi-apps/tree/master/apps/Min)*** ![This is an image](https://github.com/Botspot/pi-apps/blob/master/apps/Min/icon-24.png)
 
     A fast, minimal browser that protects your privacy.
     
     To run: Menu -> Internet -> Min
     To run in terminal: min
 
-### ***[Pale Moon](https://github.com/Botspot/pi-apps/tree/master/apps/Pale%20Moon)*** ![This is an image](https://github.com/Botspot/pi-apps/tree/master/apps/Pale%20Moon/icon-24.png)
+### ***[Pale Moon](https://github.com/Botspot/pi-apps/tree/master/apps/Pale%20Moon)*** ![This is an image](https://github.com/Botspot/pi-apps/blob/master/apps/Pale%20Moon/icon-24.png)
 
     A distant fork of Firefox, this is a lightweight and customizable web browser.
     Pale Moon offers you a browsing experience in a browser completely built
@@ -777,7 +777,7 @@
     To run: Menu -> Internet -> Pale Moon
     To run in terminal: palemoon
 
-### ***[Puffin](https://github.com/Botspot/pi-apps/tree/master/apps/Puffin)*** ![This is an image](https://github.com/Botspot/pi-apps/tree/master/apps/Puffin/icon-24.png)
+### ***[Puffin](https://github.com/Botspot/pi-apps/tree/master/apps/Puffin)*** ![This is an image](https://github.com/Botspot/pi-apps/blob/master/apps/Puffin/icon-24.png)
 
     Speeds up web browsing thanks to cloud servers.
     This web browser uses cloud servers to load websites for you, instead of making your Pi do it all.
@@ -786,7 +786,7 @@
     To run: Menu -> Internet -> Puffin Internet Terminal (Demo)
     To run in a terminal: puffin-internet-terminal-demo
 
-### ***[Quartz](https://github.com/Botspot/pi-apps/tree/master/apps/Quartz)*** ![This is an image](https://github.com/Botspot/pi-apps/tree/master/apps/Quartz/icon-24.png)
+### ***[Quartz](https://github.com/Botspot/pi-apps/tree/master/apps/Quartz)*** ![This is an image](https://github.com/Botspot/pi-apps/blob/master/apps/Quartz/icon-24.png)
 
     A useful fast Web Browser for Windows and Linux written in pyqt5 webkit.
     
@@ -796,18 +796,18 @@
     
     To save pages to read later, print feature can be used to save as pdf. And it can also export the whole page as png image.
 
-### ***[Tor](https://github.com/Botspot/pi-apps/tree/master/apps/Tor)*** ![This is an image](https://github.com/Botspot/pi-apps/tree/master/apps/Tor/icon-24.png)
+### ***[Tor](https://github.com/Botspot/pi-apps/tree/master/apps/Tor)*** ![This is an image](https://github.com/Botspot/pi-apps/blob/master/apps/Tor/icon-24.png)
 
     The Tor Browser is a web broswer that anonymizes your web traffic using the Tor network, making it easy to protect your identity online.
 
-### ***[Vivaldi](https://github.com/Botspot/pi-apps/tree/master/apps/Vivaldi)*** ![This is an image](https://github.com/Botspot/pi-apps/tree/master/apps/Vivaldi/icon-24.png)
+### ***[Vivaldi](https://github.com/Botspot/pi-apps/tree/master/apps/Vivaldi)*** ![This is an image](https://github.com/Botspot/pi-apps/blob/master/apps/Vivaldi/icon-24.png)
 
     Fast. private browser with unique features.
     
     official vivaldi browser for arm linux.
 # Multimedia
 
-### ***[Bongo Cam](https://github.com/Botspot/pi-apps/tree/master/apps/Bongo%20Cam)*** ![This is an image](https://github.com/Botspot/pi-apps/tree/master/apps/Bongo%20Cam/icon-24.png)
+### ***[Bongo Cam](https://github.com/Botspot/pi-apps/tree/master/apps/Bongo%20Cam)*** ![This is an image](https://github.com/Botspot/pi-apps/blob/master/apps/Bongo%20Cam/icon-24.png)
 
     If you want to make a video but don't want to show your face, why not use this animated cat program?
     This app displays a cat. It can type on the keyboard or move the mouse. It mirrors your mouse movements.
@@ -817,7 +817,7 @@
     Go here for configuration options: https://github.com/kuroni/bongocat-osu/wiki/Settings
     NOTE: The app files are stored in ~/bongocam/
 
-### ***[Chromium Widevine](https://github.com/Botspot/pi-apps/tree/master/apps/Chromium%20Widevine)*** ![This is an image](https://github.com/Botspot/pi-apps/tree/master/apps/Chromium%20Widevine/icon-24.png)
+### ***[Chromium Widevine](https://github.com/Botspot/pi-apps/tree/master/apps/Chromium%20Widevine)*** ![This is an image](https://github.com/Botspot/pi-apps/blob/master/apps/Chromium%20Widevine/icon-24.png)
 
     Widevine DRM support for any version of chromium-browser.
     This adds ChromeOS's Widevine video decoding library to Chromium, and creates a second menu button with a ChromeOS user-agent. All websites will think your Pi is a Chromebook!
@@ -840,7 +840,7 @@
     • BritBox
     • Bell Satellite TV
 
-### ***[FreeTube](https://github.com/Botspot/pi-apps/tree/master/apps/FreeTube)*** ![This is an image](https://github.com/Botspot/pi-apps/tree/master/apps/FreeTube/icon-24.png)
+### ***[FreeTube](https://github.com/Botspot/pi-apps/tree/master/apps/FreeTube)*** ![This is an image](https://github.com/Botspot/pi-apps/blob/master/apps/FreeTube/icon-24.png)
 
     Privacy-friendly YouTube player.
     Use YouTube without advertisements and prevent Google from tracking you with their cookies and JavaScript.
@@ -848,28 +848,28 @@
     FreeTube has an interface similar to YouTube, but is slower and more innefficient than YouTubuddy. Try both and see which one you prefer!
     Disabling the compositor improves playback performance.
 
-### ***[MuseScore](https://github.com/Botspot/pi-apps/tree/master/apps/MuseScore)*** ![This is an image](https://github.com/Botspot/pi-apps/tree/master/apps/MuseScore/icon-24.png)
+### ***[MuseScore](https://github.com/Botspot/pi-apps/tree/master/apps/MuseScore)*** ![This is an image](https://github.com/Botspot/pi-apps/blob/master/apps/MuseScore/icon-24.png)
 
     Professional music notation software
     To run: Menu -> Sound & Video -> MuseScore 2
     To run in terminal: mscore
 
-### ***[OBS Studio](https://github.com/Botspot/pi-apps/tree/master/apps/OBS%20Studio)*** ![This is an image](https://github.com/Botspot/pi-apps/tree/master/apps/OBS%20Studio/icon-24.png)
+### ***[OBS Studio](https://github.com/Botspot/pi-apps/tree/master/apps/OBS%20Studio)*** ![This is an image](https://github.com/Botspot/pi-apps/blob/master/apps/OBS%20Studio/icon-24.png)
 
     Free and open source software for video recording and live streaming.
     
     To run: Menu -> Sound & Video -> OBS Studio
     To run in a terminal: obs
 
-### ***[Sonic Pi](https://github.com/Botspot/pi-apps/tree/master/apps/Sonic%20Pi)*** ![This is an image](https://github.com/Botspot/pi-apps/tree/master/apps/Sonic%20Pi/icon-24.png)
+### ***[Sonic Pi](https://github.com/Botspot/pi-apps/tree/master/apps/Sonic%20Pi)*** ![This is an image](https://github.com/Botspot/pi-apps/blob/master/apps/Sonic%20Pi/icon-24.png)
 
     Write code to make music. Latest version of Sonic Pi.
 
-### ***[WACUP (new WinAmp)](https://github.com/Botspot/pi-apps/tree/master/apps/WACUP%20(new%20WinAmp))*** ![This is an image](https://github.com/Botspot/pi-apps/tree/master/apps/WACUP%20(new%20WinAmp)/icon-24.png)
+### ***[WACUP (new WinAmp)](https://github.com/Botspot/pi-apps/tree/master/apps/WACUP%20(new%20WinAmp))*** ![This is an image](https://github.com/Botspot/pi-apps/blob/master/apps/WACUP%20(new%20WinAmp)/icon-24.png)
 
     Cross-platform audio player - emulated Windows app
 
-### ***[YouTubuddy](https://github.com/Botspot/pi-apps/tree/master/apps/YouTubuddy)*** ![This is an image](https://github.com/Botspot/pi-apps/tree/master/apps/YouTubuddy/icon-24.png)
+### ***[YouTubuddy](https://github.com/Botspot/pi-apps/tree/master/apps/YouTubuddy)*** ![This is an image](https://github.com/Botspot/pi-apps/blob/master/apps/YouTubuddy/icon-24.png)
 
     Simple YouTube search engine, downloader and player.
     - No web browser required! Easily search for videos and play them with a few clicks.
@@ -878,7 +878,7 @@
     - Supports searches, playlist URLs, and direct YouTube links. In addition, this supports URLs to many other video sites for easy downloading.
 # Tools
 
-### ***[Alacritty Terminal](https://github.com/Botspot/pi-apps/tree/master/apps/Alacritty%20Terminal)*** ![This is an image](https://github.com/Botspot/pi-apps/tree/master/apps/Alacritty%20Terminal/icon-24.png)
+### ***[Alacritty Terminal](https://github.com/Botspot/pi-apps/tree/master/apps/Alacritty%20Terminal)*** ![This is an image](https://github.com/Botspot/pi-apps/blob/master/apps/Alacritty%20Terminal/icon-24.png)
 
     A fast, cross-platform, OpenGL terminal emulator
     
@@ -887,12 +887,12 @@
     or with full path:
     /opt/alacritty/alacritty
 
-### ***[All Is Well](https://github.com/Botspot/pi-apps/tree/master/apps/All%20Is%20Well)*** ![This is an image](https://github.com/Botspot/pi-apps/tree/master/apps/All%20Is%20Well/icon-24.png)
+### ***[All Is Well](https://github.com/Botspot/pi-apps/tree/master/apps/All%20Is%20Well)*** ![This is an image](https://github.com/Botspot/pi-apps/blob/master/apps/All%20Is%20Well/icon-24.png)
 
     ALL IS WELL is a bash script that allows users to easily update and upgrade their repositories and packages on linux.
     It will also fix any broken packages and dependencies. Forget about typing all update/upgrade commands  manually, when ALL IS WELL!
 
-### ***[AndroidBuddy](https://github.com/Botspot/pi-apps/tree/master/apps/AndroidBuddy)*** ![This is an image](https://github.com/Botspot/pi-apps/tree/master/apps/AndroidBuddy/icon-24.png)
+### ***[AndroidBuddy](https://github.com/Botspot/pi-apps/tree/master/apps/AndroidBuddy)*** ![This is an image](https://github.com/Botspot/pi-apps/blob/master/apps/AndroidBuddy/icon-24.png)
 
     A GUI for Android device recovery and maintenance.
     
@@ -905,7 +905,7 @@
     - Recover files: Allows you to back up music, downloads, photos or all of your device's files.
     - AND MORE! Check out the website for more info.
 
-### ***[AntiMicroX](https://github.com/Botspot/pi-apps/tree/master/apps/AntiMicroX)*** ![This is an image](https://github.com/Botspot/pi-apps/tree/master/apps/AntiMicroX/icon-24.png)
+### ***[AntiMicroX](https://github.com/Botspot/pi-apps/tree/master/apps/AntiMicroX)*** ![This is an image](https://github.com/Botspot/pi-apps/blob/master/apps/AntiMicroX/icon-24.png)
 
     A graphical program used to map keyboard buttons and mouse controls to a gamepad.
     
@@ -914,7 +914,7 @@
     Run from Menu: Menu -> Accesories -> AntiMicroX
     Run from Terminal: antimicrox
 
-### ***[Autostar](https://github.com/Botspot/pi-apps/tree/master/apps/Autostar)*** ![This is an image](https://github.com/Botspot/pi-apps/tree/master/apps/Autostar/icon-24.png)
+### ***[Autostar](https://github.com/Botspot/pi-apps/tree/master/apps/Autostar)*** ![This is an image](https://github.com/Botspot/pi-apps/blob/master/apps/Autostar/icon-24.png)
 
     Simple utility to make programs run on boot. The sky's the limit.
     People use this to:
@@ -926,13 +926,13 @@
     To run: Menu -> Accessories -> AutoStar
     To run in terminal: ~/autostar/main.sh
 
-### ***[BalenaEtcher](https://github.com/Botspot/pi-apps/tree/master/apps/BalenaEtcher)*** ![This is an image](https://github.com/Botspot/pi-apps/tree/master/apps/BalenaEtcher/icon-24.png)
+### ***[BalenaEtcher](https://github.com/Botspot/pi-apps/tree/master/apps/BalenaEtcher)*** ![This is an image](https://github.com/Botspot/pi-apps/blob/master/apps/BalenaEtcher/icon-24.png)
 
     Flash SD cards with a disk image. Many file types supported.
     To run: Menu -> Accessories -> BalenaEtcher
     To run in a terminal: /opt/balenaEtcher/balena-etcher-electron
 
-### ***[BleachBit](https://github.com/Botspot/pi-apps/tree/master/apps/BleachBit)*** ![This is an image](https://github.com/Botspot/pi-apps/tree/master/apps/BleachBit/icon-24.png)
+### ***[BleachBit](https://github.com/Botspot/pi-apps/tree/master/apps/BleachBit)*** ![This is an image](https://github.com/Botspot/pi-apps/blob/master/apps/BleachBit/icon-24.png)
 
     BleachBit is a free and open-source disk space cleaner, privacy manager, and computer system optimizer. Not outdated like the APT repo's BleachBit.
     
@@ -949,11 +949,11 @@
     - Official dark theme support
     - Support showing debug messages
 
-### ***[BlockBench](https://github.com/Botspot/pi-apps/tree/master/apps/BlockBench)*** ![This is an image](https://github.com/Botspot/pi-apps/tree/master/apps/BlockBench/icon-24.png)
+### ***[BlockBench](https://github.com/Botspot/pi-apps/tree/master/apps/BlockBench)*** ![This is an image](https://github.com/Botspot/pi-apps/blob/master/apps/BlockBench/icon-24.png)
 
     Blockbench is a free, modern model editor for low-poly and boxy models with pixel art textures. Models can be exported into standardized formats, to be shared, rendered, 3D-printed, or used in game engines. There are also multiple dedicated formats for Minecraft Java and Bedrock Edition with format-specific features.
 
-### ***[Box64](https://github.com/Botspot/pi-apps/tree/master/apps/Box64)*** ![This is an image](https://github.com/Botspot/pi-apps/tree/master/apps/Box64/icon-24.png)
+### ***[Box64](https://github.com/Botspot/pi-apps/tree/master/apps/Box64)*** ![This is an image](https://github.com/Botspot/pi-apps/blob/master/apps/Box64/icon-24.png)
 
     Easily emulate x86_64 linux apps on Raspberry Pi.
     
@@ -961,14 +961,14 @@
     
     Because Box64 uses the native versions of some "system" libraries, like libc, libm, SDL, and OpenGL, it's easy to integrate and use with most applications, and performance can be surprisingly high in many cases.
 
-### ***[Box86](https://github.com/Botspot/pi-apps/tree/master/apps/Box86)*** ![This is an image](https://github.com/Botspot/pi-apps/tree/master/apps/Box86/icon-24.png)
+### ***[Box86](https://github.com/Botspot/pi-apps/tree/master/apps/Box86)*** ![This is an image](https://github.com/Botspot/pi-apps/blob/master/apps/Box86/icon-24.png)
 
     Easily emulate x86 linux apps on Raspberry Pi.
     Box86 lets you run x86 Linux programs (such as games) on non-x86 Linux, like ARM (host system needs to be 32bit little-endian).
     Because Box86 uses the native versions of some "system" libraries, like libc, libm, SDL and OpenGL, it's easy to integrate and use, and performance can be surprisingly high in some cases.
     Box86 now integrates a DynaRec (dynamic recompiler) for the ARM platform, providing a speed boost between 5 to 10 times faster than only using the interpreter.
 
-### ***[btop++](https://github.com/Botspot/pi-apps/tree/master/apps/btop++)*** ![This is an image](https://github.com/Botspot/pi-apps/tree/master/apps/btop++/icon-24.png)
+### ***[btop++](https://github.com/Botspot/pi-apps/tree/master/apps/btop++)*** ![This is an image](https://github.com/Botspot/pi-apps/blob/master/apps/btop++/icon-24.png)
 
     Awesome terminal resource monitor and task manager, similar to htop.
     
@@ -979,7 +979,7 @@
     
     If you want to look at screenshots of btop, go to the GitHub README.
 
-### ***[Clam Antivirus](https://github.com/Botspot/pi-apps/tree/master/apps/Clam%20Antivirus)*** ![This is an image](https://github.com/Botspot/pi-apps/tree/master/apps/Clam%20Antivirus/icon-24.png)
+### ***[Clam Antivirus](https://github.com/Botspot/pi-apps/tree/master/apps/Clam%20Antivirus)*** ![This is an image](https://github.com/Botspot/pi-apps/blob/master/apps/Clam%20Antivirus/icon-24.png)
 
     Open-source antivirus for your pi
     Run with the command "clamscan" or go to Menu > Utility > ClamTK.
@@ -990,14 +990,14 @@
      ∙ Has a GUI to control it
     
 
-### ***[CommanderPi](https://github.com/Botspot/pi-apps/tree/master/apps/CommanderPi)*** ![This is an image](https://github.com/Botspot/pi-apps/tree/master/apps/CommanderPi/icon-24.png)
+### ***[CommanderPi](https://github.com/Botspot/pi-apps/tree/master/apps/CommanderPi)*** ![This is an image](https://github.com/Botspot/pi-apps/blob/master/apps/CommanderPi/icon-24.png)
 
     Easy RaspberryPi4 GUI system managment
     Using CommanderPi, you can change overclock settings, bootloader settings, switch kernels, and view performance diagnostics.
     To run: Menu -> Accessories -> CommanderPi
     To run in a terminal: /home/pi/CommanderPi/src/start.sh
 
-### ***[FF Multi Converter](https://github.com/Botspot/pi-apps/tree/master/apps/FF%20Multi%20Converter)*** ![This is an image](https://github.com/Botspot/pi-apps/tree/master/apps/FF%20Multi%20Converter/icon-24.png)
+### ***[FF Multi Converter](https://github.com/Botspot/pi-apps/tree/master/apps/FF%20Multi%20Converter)*** ![This is an image](https://github.com/Botspot/pi-apps/blob/master/apps/FF%20Multi%20Converter/icon-24.png)
 
     FF Multi Converter is a simple graphical application for Linux which enables you to convert audio,
     video, image and document files.
@@ -1011,7 +1011,7 @@
     Run from Menu: Menu -> Accesories -> FF Multi Converter
     Run from Terminal: ffmulticonverter
 
-### ***[Flameshot](https://github.com/Botspot/pi-apps/tree/master/apps/Flameshot)*** ![This is an image](https://github.com/Botspot/pi-apps/tree/master/apps/Flameshot/icon-24.png)
+### ***[Flameshot](https://github.com/Botspot/pi-apps/tree/master/apps/Flameshot)*** ![This is an image](https://github.com/Botspot/pi-apps/blob/master/apps/Flameshot/icon-24.png)
 
     A simple tool to take screenshots of your screen or just parts of the screen. It is similar to Microsoft's Snipping Tool.
     
@@ -1019,7 +1019,7 @@
     To use: find the flameshot icon in your taskbar (system tray) and click it to open Flameshot.
     To run in a terminal: flameshot
 
-### ***[Geekbench](https://github.com/Botspot/pi-apps/tree/master/apps/Geekbench)*** ![This is an image](https://github.com/Botspot/pi-apps/tree/master/apps/Geekbench/icon-24.png)
+### ***[Geekbench](https://github.com/Botspot/pi-apps/tree/master/apps/Geekbench)*** ![This is an image](https://github.com/Botspot/pi-apps/blob/master/apps/Geekbench/icon-24.png)
 
     Geekbench 5 is a cross-platform benchmark that measures your system's performance with the press of a button. 
     How will your mobile device or desktop computer perform when push comes to crunch? 
@@ -1028,14 +1028,14 @@
     
     To run in terminal: geekbench
 
-### ***[Github-CLI](https://github.com/Botspot/pi-apps/tree/master/apps/Github-CLI)*** ![This is an image](https://github.com/Botspot/pi-apps/tree/master/apps/Github-CLI/icon-24.png)
+### ***[Github-CLI](https://github.com/Botspot/pi-apps/tree/master/apps/Github-CLI)*** ![This is an image](https://github.com/Botspot/pi-apps/blob/master/apps/Github-CLI/icon-24.png)
 
     gh is GitHub on the command line.
     It brings pull requests, issues, and other GitHub concepts to the terminal next to where you are already working with git and your code.
     
     to run (terminal only): gh
 
-### ***[Https File Server](https://github.com/Botspot/pi-apps/tree/master/apps/Https%20File%20Server)*** ![This is an image](https://github.com/Botspot/pi-apps/tree/master/apps/Https%20File%20Server/icon-24.png)
+### ***[Https File Server](https://github.com/Botspot/pi-apps/tree/master/apps/Https%20File%20Server)*** ![This is an image](https://github.com/Botspot/pi-apps/blob/master/apps/Https%20File%20Server/icon-24.png)
 
     Simple file-sharing webserver. Other computers on your local network can connect to your computer from the web browser and download files you share.
     Or, you can enable port forwarding on your router so that anyone on the Internet can download your files.
@@ -1043,31 +1043,31 @@
     
     To launch: Menu -> Applications -> 
 
-### ***[Imager](https://github.com/Botspot/pi-apps/tree/master/apps/Imager)*** ![This is an image](https://github.com/Botspot/pi-apps/tree/master/apps/Imager/icon-24.png)
+### ***[Imager](https://github.com/Botspot/pi-apps/tree/master/apps/Imager)*** ![This is an image](https://github.com/Botspot/pi-apps/blob/master/apps/Imager/icon-24.png)
 
     Raspberry Pi's official SD card imaging utility.
     This includes many features and customizations you can make to the image before flashing, and is overall very reliable.
     To run: Menu -> Accessories -> Imager
     To run in terminal: rpi-imager
 
-### ***[Mission Planner](https://github.com/Botspot/pi-apps/tree/master/apps/Mission%20Planner)*** ![This is an image](https://github.com/Botspot/pi-apps/tree/master/apps/Mission%20Planner/icon-24.png)
+### ***[Mission Planner](https://github.com/Botspot/pi-apps/tree/master/apps/Mission%20Planner)*** ![This is an image](https://github.com/Botspot/pi-apps/blob/master/apps/Mission%20Planner/icon-24.png)
 
     Software used to control autonomous vehicles.
     Mission Planner is a free, open-source ground station for communicating with autonomous aircraft, vehicles, or boats running Ardupilot firmware. It's used to monitor such vehicles, view logs, and create waypoint missions.
 
-### ***[Nautilus](https://github.com/Botspot/pi-apps/tree/master/apps/Nautilus)*** ![This is an image](https://github.com/Botspot/pi-apps/tree/master/apps/Nautilus/icon-24.png)
+### ***[Nautilus](https://github.com/Botspot/pi-apps/tree/master/apps/Nautilus)*** ![This is an image](https://github.com/Botspot/pi-apps/blob/master/apps/Nautilus/icon-24.png)
 
     Feature-rich file manager for the GNOME desktop
     To run: Menu -> Accessories -> Nautilus
     To run in terminal: nautilus
 
-### ***[Node.js](https://github.com/Botspot/pi-apps/tree/master/apps/Node.js)*** ![This is an image](https://github.com/Botspot/pi-apps/tree/master/apps/Node.js/icon-24.png)
+### ***[Node.js](https://github.com/Botspot/pi-apps/tree/master/apps/Node.js)*** ![This is an image](https://github.com/Botspot/pi-apps/blob/master/apps/Node.js/icon-24.png)
 
     JavaScript code outside a web browser.
     Node.js is used for all npm packages and is the foundation of Electron.
     As usual, this app will keep it updated.
 
-### ***[Pi-Apps Terminal Plugin (bash)](https://github.com/Botspot/pi-apps/tree/master/apps/Pi-Apps%20Terminal%20Plugin%20(bash))*** ![This is an image](https://github.com/Botspot/pi-apps/tree/master/apps/Pi-Apps%20Terminal%20Plugin%20(bash)/icon-24.png)
+### ***[Pi-Apps Terminal Plugin (bash)](https://github.com/Botspot/pi-apps/tree/master/apps/Pi-Apps%20Terminal%20Plugin%20(bash))*** ![This is an image](https://github.com/Botspot/pi-apps/blob/master/apps/Pi-Apps%20Terminal%20Plugin%20(bash)/icon-24.png)
 
     Pi-apps terminal is a script that lets you use pi-apps from the terminal, its written in bash.
     It has all the commands you will ever need:
@@ -1087,7 +1087,7 @@
     
     and it makes life easier by eliminating the use of quotes for apps with a space in their name (unless you are using 'multi-install' or 'multi-uninstall').
 
-### ***[Pi-Apps Terminal Plugin (python)](https://github.com/Botspot/pi-apps/tree/master/apps/Pi-Apps%20Terminal%20Plugin%20(python))*** ![This is an image](https://github.com/Botspot/pi-apps/tree/master/apps/Pi-Apps%20Terminal%20Plugin%20(python)/icon-24.png)
+### ***[Pi-Apps Terminal Plugin (python)](https://github.com/Botspot/pi-apps/tree/master/apps/Pi-Apps%20Terminal%20Plugin%20(python))*** ![This is an image](https://github.com/Botspot/pi-apps/blob/master/apps/Pi-Apps%20Terminal%20Plugin%20(python)/icon-24.png)
 
     This is a terminal version of pi apps but with more features.
     
@@ -1106,12 +1106,12 @@
     "gui"  Launches gui for pi-apps
     
     Run "pi-apps help" to get this information
-### ***[PiGro](https://github.com/Botspot/pi-apps/tree/master/apps/PiGro)*** ![This is an image](https://github.com/Botspot/pi-apps/tree/master/apps/PiGro/icon-24.png)
+### ***[PiGro](https://github.com/Botspot/pi-apps/tree/master/apps/PiGro)*** ![This is an image](https://github.com/Botspot/pi-apps/blob/master/apps/PiGro/icon-24.png)
 
     PiGro is a program designed to make all Debian-based distributions easier to use on the Pi.
     The most common terminal commands can be executed with one click.
 
-### ***[piKiss](https://github.com/Botspot/pi-apps/tree/master/apps/piKiss)*** ![This is an image](https://github.com/Botspot/pi-apps/tree/master/apps/piKiss/icon-24.png)
+### ***[piKiss](https://github.com/Botspot/pi-apps/tree/master/apps/piKiss)*** ![This is an image](https://github.com/Botspot/pi-apps/blob/master/apps/piKiss/icon-24.png)
 
     A bunch of scripts with a menu to make your life easier. 
     To run: Menu -> System Tools -> PiKiss
@@ -1122,7 +1122,7 @@
      ∙ Install apps like OBS and Cool-Retro-Term!
      ∙ AND MUCH MORE!
 
-### ***[Pi Power Tools](https://github.com/Botspot/pi-apps/tree/master/apps/Pi%20Power%20Tools)*** ![This is an image](https://github.com/Botspot/pi-apps/tree/master/apps/Pi%20Power%20Tools/icon-24.png)
+### ***[Pi Power Tools](https://github.com/Botspot/pi-apps/tree/master/apps/Pi%20Power%20Tools)*** ![This is an image](https://github.com/Botspot/pi-apps/blob/master/apps/Pi%20Power%20Tools/icon-24.png)
 
     Easily edit RaspiOS image files with a suite of useful tools.
     All features: Advanced Mount, Shrink, Expand, Flash, Boot in a VM, Download, Mount (View), Edit partitions, and Repair.
@@ -1130,20 +1130,20 @@
     To run: Menu -> Accessories -> Pi Power Tools
     To run in a terminal: ~/Pi-Power-Tools/home
 
-### ***[PiSafe](https://github.com/Botspot/pi-apps/tree/master/apps/PiSafe)*** ![This is an image](https://github.com/Botspot/pi-apps/tree/master/apps/PiSafe/icon-24.png)
+### ***[PiSafe](https://github.com/Botspot/pi-apps/tree/master/apps/PiSafe)*** ![This is an image](https://github.com/Botspot/pi-apps/blob/master/apps/PiSafe/icon-24.png)
 
     Create compressed image files.  Flash SD cards from a disk image. Many file types supported.
     To run: Menu -> Accessories -> PiSafe
     To run in a terminal: pisafe
 
-### ***[QEMU](https://github.com/Botspot/pi-apps/tree/master/apps/QEMU)*** ![This is an image](https://github.com/Botspot/pi-apps/tree/master/apps/QEMU/icon-24.png)
+### ***[QEMU](https://github.com/Botspot/pi-apps/tree/master/apps/QEMU)*** ![This is an image](https://github.com/Botspot/pi-apps/blob/master/apps/QEMU/icon-24.png)
 
     QEMU is a generic and open source machine emulator and virtualizer.
     Latest version of QEMU, Not outdated like the repository's QEMU.
     If you ever had trouble using the repository's QEMU, this version will work way better.
     (for example the MacOS 9 dock doesn't appear using the repository's QEMU).
 
-### ***[Raspi2png](https://github.com/Botspot/pi-apps/tree/master/apps/Raspi2png)*** ![This is an image](https://github.com/Botspot/pi-apps/tree/master/apps/Raspi2png/icon-24.png)
+### ***[Raspi2png](https://github.com/Botspot/pi-apps/tree/master/apps/Raspi2png)*** ![This is an image](https://github.com/Botspot/pi-apps/blob/master/apps/Raspi2png/icon-24.png)
 
     Takes a screenshot of the framebuffer.
     Useful for overlay applications, like Minecraft or VLC, as this will capture them properly.
@@ -1151,35 +1151,35 @@
     Run in a terminal: raspi2png
     The resulting image will be saved to /home/pi/snapshot.png
 
-### ***[Scrcpy](https://github.com/Botspot/pi-apps/tree/master/apps/Scrcpy)*** ![This is an image](https://github.com/Botspot/pi-apps/tree/master/apps/Scrcpy/icon-24.png)
+### ***[Scrcpy](https://github.com/Botspot/pi-apps/tree/master/apps/Scrcpy)*** ![This is an image](https://github.com/Botspot/pi-apps/blob/master/apps/Scrcpy/icon-24.png)
 
     Screen mirror over USB or wireless ADB
 
-### ***[Screenshot](https://github.com/Botspot/pi-apps/tree/master/apps/Screenshot)*** ![This is an image](https://github.com/Botspot/pi-apps/tree/master/apps/Screenshot/icon-24.png)
+### ***[Screenshot](https://github.com/Botspot/pi-apps/tree/master/apps/Screenshot)*** ![This is an image](https://github.com/Botspot/pi-apps/blob/master/apps/Screenshot/icon-24.png)
 
     Simple interface for capturing screenshots, similar to the Windows Snipping Tool.
     To run: Menu -> Accessories -> Screenshot
     To run in terminal: gnome-screenshot
 
-### ***[Snapdrop](https://github.com/Botspot/pi-apps/tree/master/apps/Snapdrop)*** ![This is an image](https://github.com/Botspot/pi-apps/tree/master/apps/Snapdrop/icon-24.png)
+### ***[Snapdrop](https://github.com/Botspot/pi-apps/tree/master/apps/Snapdrop)*** ![This is an image](https://github.com/Botspot/pi-apps/blob/master/apps/Snapdrop/icon-24.png)
 
     Share files with nearby devices on the local network. Inspired by Apple's Airdrop.
     To run: Menu -> Internet -> Snapdrop
     To use: Open a web browser on the other computer/smartphone and go to snapdrop.net
     Now drag and drop files to the website, and the other device will see the files and download them.
 
-### ***[Snap Store](https://github.com/Botspot/pi-apps/tree/master/apps/Snap%20Store)*** ![This is an image](https://github.com/Botspot/pi-apps/tree/master/apps/Snap%20Store/icon-24.png)
+### ***[Snap Store](https://github.com/Botspot/pi-apps/tree/master/apps/Snap%20Store)*** ![This is an image](https://github.com/Botspot/pi-apps/blob/master/apps/Snap%20Store/icon-24.png)
 
     Snaps are app packages for desktop, cloud and IoT that are easy to install, secure, cross‐platform and dependency‐free.
     Snaps are discoverable and installable from the Snap Store, the app store for Linux with an audience of millions.
 
-### ***[Synaptic](https://github.com/Botspot/pi-apps/tree/master/apps/Synaptic)*** ![This is an image](https://github.com/Botspot/pi-apps/tree/master/apps/Synaptic/icon-24.png)
+### ***[Synaptic](https://github.com/Botspot/pi-apps/tree/master/apps/Synaptic)*** ![This is an image](https://github.com/Botspot/pi-apps/blob/master/apps/Synaptic/icon-24.png)
 
     Advanced APT-package-management tool
     To run: Menu -> Preferences -> Synaptic Package Manager
     To run in terminal: sudo synaptic
 
-### ***[Sysmon](https://github.com/Botspot/pi-apps/tree/master/apps/Sysmon)*** ![This is an image](https://github.com/Botspot/pi-apps/tree/master/apps/Sysmon/icon-24.png)
+### ***[Sysmon](https://github.com/Botspot/pi-apps/tree/master/apps/Sysmon)*** ![This is an image](https://github.com/Botspot/pi-apps/blob/master/apps/Sysmon/icon-24.png)
 
     Monitor your Raspberry Pi using a web browser on another computer.
     This is a background service that hosts a website at <your Pi's IP address>:6969. Using any computer on your local network, you can go to that website and view many useful statistics. (And some useless ones too)
@@ -1188,7 +1188,7 @@
     
     As mentioned earlier, the website is only visible to computers in the local network.
 
-### ***[Temps](https://github.com/Botspot/pi-apps/tree/master/apps/Temps)*** ![This is an image](https://github.com/Botspot/pi-apps/tree/master/apps/Temps/icon-24.png)
+### ***[Temps](https://github.com/Botspot/pi-apps/tree/master/apps/Temps)*** ![This is an image](https://github.com/Botspot/pi-apps/blob/master/apps/Temps/icon-24.png)
 
     Temps is a modern and minimal menubar application based on Electron with actual weather information and forecast.
     
@@ -1196,14 +1196,14 @@
     or from Terminal: temps
     
 
-### ***[Timeshift](https://github.com/Botspot/pi-apps/tree/master/apps/Timeshift)*** ![This is an image](https://github.com/Botspot/pi-apps/tree/master/apps/Timeshift/icon-24.png)
+### ***[Timeshift](https://github.com/Botspot/pi-apps/tree/master/apps/Timeshift)*** ![This is an image](https://github.com/Botspot/pi-apps/blob/master/apps/Timeshift/icon-24.png)
 
     System restore tool for Linux that provides functionality similar to the System Restore feature in Windows and the Time Machine tool in Mac OS.
     System restore tool for Linux. Creates filesystem snapshots using rsync+hardlinks, or BTRFS snapshots. Supports scheduled snapshots, multiple backup levels, and exclude filters. Snapshots can be restored while system is running or from Live CD/USB.
     
     to run from terminal: timeshift
 
-### ***[tldr](https://github.com/Botspot/pi-apps/tree/master/apps/tldr)*** ![This is an image](https://github.com/Botspot/pi-apps/tree/master/apps/tldr/icon-24.png)
+### ***[tldr](https://github.com/Botspot/pi-apps/tree/master/apps/tldr)*** ![This is an image](https://github.com/Botspot/pi-apps/blob/master/apps/tldr/icon-24.png)
 
     The tldr project is a collection of community-maintained help pages for command-line tools, that aims to be a simpler, more approachable complement to traditional man pages.
     
@@ -1213,21 +1213,21 @@
     
     It also is more digestable than man pages which blasts pages of useless stuff at you every time you use it.
 
-### ***[Update Buddy](https://github.com/Botspot/pi-apps/tree/master/apps/Update%20Buddy)*** ![This is an image](https://github.com/Botspot/pi-apps/tree/master/apps/Update%20Buddy/icon-24.png)
+### ***[Update Buddy](https://github.com/Botspot/pi-apps/tree/master/apps/Update%20Buddy)*** ![This is an image](https://github.com/Botspot/pi-apps/blob/master/apps/Update%20Buddy/icon-24.png)
 
     Automatically check for APT updates on boot.
     If anything can be upgraded, asks permission to upgrade.
     To run: should run automatically on startup.
     To run in a terminal: ~/update-buddy/onstartup.sh
 
-### ***[USBImager](https://github.com/Botspot/pi-apps/tree/master/apps/USBImager)*** ![This is an image](https://github.com/Botspot/pi-apps/tree/master/apps/USBImager/icon-24.png)
+### ***[USBImager](https://github.com/Botspot/pi-apps/tree/master/apps/USBImager)*** ![This is an image](https://github.com/Botspot/pi-apps/blob/master/apps/USBImager/icon-24.png)
 
     A very minimal GUI app that can write compressed disk images to USB drives.
     USBImager is a very useful and minimal app that works like etcher and Raspberry Pi imager but needs less resources, (it's less then 400kb).
     
     To run from terminal, type: usbimager.
 
-### ***[VeraCrypt](https://github.com/Botspot/pi-apps/tree/master/apps/VeraCrypt)*** ![This is an image](https://github.com/Botspot/pi-apps/tree/master/apps/VeraCrypt/icon-24.png)
+### ***[VeraCrypt](https://github.com/Botspot/pi-apps/tree/master/apps/VeraCrypt)*** ![This is an image](https://github.com/Botspot/pi-apps/blob/master/apps/VeraCrypt/icon-24.png)
 
     Open source disk encryption software
     - Creates a virtual encrypted disk within a file and mounts it as a real disk.
@@ -1239,7 +1239,7 @@
     - Provides plausible deniability, in case an adversary forces you to reveal the password: Hidden volume (steganography) and hidden operating system.
     - More information about the features of VeraCrypt may be found in the documentation.
 
-### ***[Windows Flasher](https://github.com/Botspot/pi-apps/tree/master/apps/Windows%20Flasher)*** ![This is an image](https://github.com/Botspot/pi-apps/tree/master/apps/Windows%20Flasher/icon-24.png)
+### ***[Windows Flasher](https://github.com/Botspot/pi-apps/tree/master/apps/Windows%20Flasher)*** ![This is an image](https://github.com/Botspot/pi-apps/blob/master/apps/Windows%20Flasher/icon-24.png)
 
     Install Windows 10 or Windows 11 on a Raspberry Pi SD card.
     This tool is a 100% legal way to use any Debian or Ubuntu Linux operating system to flash a RPi's SD card with the necessary files to run Windows 10 or 11.
@@ -1258,7 +1258,7 @@
     
     If you encounter problems, we recommend you run WoR-flasher in a terminal to catch any errors.
 
-### ***[Wine (x86)](https://github.com/Botspot/pi-apps/tree/master/apps/Wine%20(x86))*** ![This is an image](https://github.com/Botspot/pi-apps/tree/master/apps/Wine%20(x86)/icon-24.png)
+### ***[Wine (x86)](https://github.com/Botspot/pi-apps/tree/master/apps/Wine%20(x86))*** ![This is an image](https://github.com/Botspot/pi-apps/blob/master/apps/Wine%20(x86)/icon-24.png)
 
     Run x86 Windows apps with a box86-emulated version of x86 wine.
     To run: wine path/to/file.exe
@@ -1270,7 +1270,7 @@
     Need support with running a game or app with wine and box86? Ask it on the Pi Labs Discord: https://discord.gg/JKNQXprqUd
 # hidden
 
-### ***[template](https://github.com/Botspot/pi-apps/tree/master/apps/template)*** ![This is an image](https://github.com/Botspot/pi-apps/tree/master/apps/template/icon-24.png)
+### ***[template](https://github.com/Botspot/pi-apps/tree/master/apps/template)*** ![This is an image](https://github.com/Botspot/pi-apps/blob/master/apps/template/icon-24.png)
 
     Short description on this first line. This will be the tooltip.
     Be sure to mention HOW TO RUN this app, both from the menu and from a terminal.
